@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utilities - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .utility-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .utility-example {
+            margin: 0.5rem;
+            padding: 0.5rem 1rem;
+        }
+        .demo-section {
+            padding: 2rem;
+            margin: 1rem 0;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.375rem;
+        }
+        .utility-box {
+            background: #0d6efd;
+            color: white;
+            padding: 1rem;
+            margin: 0.5rem;
+            border-radius: 0.375rem;
+            text-align: center;
+        }
+        .utility-preview {
+            background: #e9ecef;
+            padding: 1rem;
+            border-radius: 0.375rem;
+            margin-top: 1rem;
+        }
+        .border-demo {
+            width: 100px;
+            height: 100px;
+            margin: 0.5rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .shadow-demo {
+            width: 120px;
+            height: 120px;
+            margin: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            border-radius: 0.375rem;
+        }
+        .spacing-demo {
+            background: #0d6efd;
+            color: white;
+            padding: 0.5rem;
+            margin: 0.25rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Utilidades de Bootstrap</h1>
+        <p>Clases utilitarias para un desarrollo rápido y consistente</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Espaciado (Spacing) -->
+    <section class="content-section">
+        <h2> Utilidades de Espaciado</h2>
+        <p>Clases para margin y padding en todas las direcciones.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section">
+                <h5>Margin (m)</h5>
+                <div class="mb-3">
+                    <div class="spacing-demo m-0">m-0</div>
+                    <div class="spacing-demo m-1">m-1</div>
+                    <div class="spacing-demo m-2">m-2</div>
+                    <div class="spacing-demo m-3">m-3</div>
+                    <div class="spacing-demo m-4">m-4</div>
+                    <div class="spacing-demo m-5">m-5</div>
+                    <div class="spacing-demo m-auto">m-auto</div>
+                </div>
+
+                <h5 class="mt-4">Padding (p)</h5>
+                <div class="mb-3">
+                    <div class="spacing-demo p-0">p-0</div>
+                    <div class="spacing-demo p-1">p-1</div>
+                    <div class="spacing-demo p-2">p-2</div>
+                    <div class="spacing-demo p-3">p-3</div>
+                    <div class="spacing-demo p-4">p-4</div>
+                    <div class="spacing-demo p-5">p-5</div>
+                </div>
+
+                <h5 class="mt-4">Direcciones específicas</h5>
+                <div class="mb-3">
+                    <div class="spacing-demo mt-2">mt-2</div>
+                    <div class="spacing-demo mb-2">mb-2</div>
+                    <div class="spacing-demo ms-2">ms-2</div>
+                    <div class="spacing-demo me-2">me-2</div>
+                    <div class="spacing-demo mx-2">mx-2</div>
+                    <div class="spacing-demo my-2">my-2</div>
+                    <div class="spacing-demo pt-2">pt-2</div>
+                    <div class="spacing-demo pb-2">pb-2</div>
+                </div>
+
+                <h5 class="mt-4">Breakpoints responsivos</h5>
+                <div class="mb-3">
+                    <div class="spacing-demo m-sm-2">m-sm-2</div>
+                    <div class="spacing-demo m-md-3">m-md-3</div>
+                    <div class="spacing-demo m-lg-4">m-lg-4</div>
+                    <div class="spacing-demo m-xl-5">m-xl-5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Margin y Padding --&gt;<br>
+            &lt;div class="m-3 p-3"&gt;m-3 p-3&lt;/div&gt;<br>
+            &lt;div class="mt-2 mb-2 ms-1 me-1"&gt;mt-2 mb-2 ms-1 me-1&lt;/div&gt;<br>
+            &lt;div class="mx-auto"&gt;mx-auto (centrado horizontal)&lt;/div&gt;<br><br>
+            
+            &lt;!-- Breakpoints responsivos --&gt;<br>
+            &lt;div class="m-2 m-md-3 m-lg-4"&gt;Espaciado responsive&lt;/div&gt;<br><br>
+            
+            &lt;!-- Valores disponibles --&gt;<br>
+            • 0: 0rem<br>
+            • 1: 0.25rem<br>
+            • 2: 0.5rem<br>
+            • 3: 1rem<br>
+            • 4: 1.5rem<br>
+            • 5: 3rem<br>
+            • auto: auto
+        </div>
+    </section>
+
+    <!-- Colores -->
+    <section class="content-section">
+        <h2> Utilidades de Color</h2>
+        <p>Clases para colores de texto, fondo y bordes.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section">
+                <h5>Colores de texto</h5>
+                <div class="mb-3">
+                    <p class="text-primary">.text-primary</p>
+                    <p class="text-secondary">.text-secondary</p>
+                    <p class="text-success">.text-success</p>
+                    <p class="text-danger">.text-danger</p>
+                    <p class="text-warning bg-dark">.text-warning</p>
+                    <p class="text-info bg-dark">.text-info</p>
+                    <p class="text-light bg-dark">.text-light</p>
+                    <p class="text-dark">.text-dark</p>
+                    <p class="text-body">.text-body</p>
+                    <p class="text-muted">.text-muted</p>
+                    <p class="text-white bg-dark">.text-white</p>
+                    <p class="text-black-50">.text-black-50</p>
+                    <p class="text-white-50 bg-dark">.text-white-50</p>
+                </div>
+
+                <h5>Colores de fondo</h5>
+                <div class="mb-3">
+                    <div class="p-3 mb-2 bg-primary text-white">.bg-primary</div>
+                    <div class="p-3 mb-2 bg-secondary text-white">.bg-secondary</div>
+                    <div class="p-3 mb-2 bg-success text-white">.bg-success</div>
+                    <div class="p-3 mb-2 bg-danger text-white">.bg-danger</div>
+                    <div class="p-3 mb-2 bg-warning text-dark">.bg-warning</div>
+                    <div class="p-3 mb-2 bg-info text-dark">.bg-info</div>
+                    <div class="p-3 mb-2 bg-light text-dark">.bg-light</div>
+                    <div class="p-3 mb-2 bg-dark text-white">.bg-dark</div>
+                    <div class="p-3 mb-2 bg-body text-dark">.bg-body</div>
+                    <div class="p-3 mb-2 bg-white text-dark">.bg-white</div>
+                    <div class="p-3 mb-2 bg-transparent text-dark">.bg-transparent</div>
+                </div>
+
+                <h5>Colores de bordes</h5>
+                <div class="mb-3">
+                    <div class="border-demo border border-primary">border-primary</div>
+                    <div class="border-demo border border-secondary">border-secondary</div>
+                    <div class="border-demo border border-success">border-success</div>
+                    <div class="border-demo border border-danger">border-danger</div>
+                    <div class="border-demo border border-warning">border-warning</div>
+                    <div class="border-demo border border-info">border-info</div>
+                    <div class="border-demo border border-light">border-light</div>
+                    <div class="border-demo border border-dark">border-dark</div>
+                    <div class="border-demo border border-white">border-white</div>
+                </div>
+
+                <h5>Utilidades de gradientes</h5>
+                <div class="mb-3">
+                    <div class="p-4 mb-2 bg-primary bg-gradient text-white">.bg-primary .bg-gradient</div>
+                    <div class="p-4 mb-2 bg-success bg-gradient text-white">.bg-success .bg-gradient</div>
+                    <div class="p-4 mb-2 bg-danger bg-gradient text-white">.bg-danger .bg-gradient</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Colores de texto --&gt;<br>
+            &lt;p class="text-primary"&gt;Texto primario&lt;/p&gt;<br>
+            &lt;p class="text-success"&gt;Texto de éxito&lt;/p&gt;<br>
+            &lt;p class="text-danger"&gt;Texto de peligro&lt;/p&gt;<br><br>
+            
+            &lt;!-- Colores de fondo --&gt;<br>
+            &lt;div class="bg-primary text-white"&gt;Fondo primario&lt;/div&gt;<br>
+            &lt;div class="bg-warning text-dark"&gt;Fondo de advertencia&lt;/div&gt;<br><br>
+            
+            &lt;!-- Colores de bordes --&gt;<br>
+            &lt;div class="border border-success"&gt;Borde de éxito&lt;/div&gt;<br>
+            &lt;div class="border border-danger"&gt;Borde de peligro&lt;/div&gt;<br><br>
+            
+            &lt;!-- Gradientes --&gt;<br>
+            &lt;div class="bg-primary bg-gradient"&gt;Gradiente primario&lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Bordes -->
+    <section class="content-section">
+        <h2> Utilidades de Bordes</h2>
+        <p>Clases para agregar, remover y estilizar bordes.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section">
+                <h5>Estilos de borde</h5>
+                <div class="mb-3">
+                    <div class="border-demo border">.border</div>
+                    <div class="border-demo border-0">.border-0</div>
+                    <div class="border-demo border-top">.border-top</div>
+                    <div class="border-demo border-end">.border-end</div>
+                    <div class="border-demo border-bottom">.border-bottom</div>
+                    <div class="border-demo border-start">.border-start</div>
+                </div>
+
+                <h5>Anchos de borde</h5>
+                <div class="mb-3">
+                    <div class="border-demo border border-1">.border-1</div>
+                    <div class="border-demo border border-2">.border-2</div>
+                    <div class="border-demo border border-3">.border-3</div>
+                    <div class="border-demo border border-4">.border-4</div>
+                    <div class="border-demo border border-5">.border-5</div>
+                </div>
+
+                <h5>Radio de borde</h5>
+                <div class="mb-3">
+                    <div class="border-demo border rounded">.rounded</div>
+                    <div class="border-demo border rounded-0">.rounded-0</div>
+                    <div class="border-demo border rounded-1">.rounded-1</div>
+                    <div class="border-demo border rounded-2">.rounded-2</div>
+                    <div class="border-demo border rounded-3">.rounded-3</div>
+                    <div class="border-demo border rounded-circle">.rounded-circle</div>
+                    <div class="border-demo border rounded-pill" style="width: 150px;">.rounded-pill</div>
+                </div>
+
+                <h5>Bordes por lados</h5>
+                <div class="mb-3">
+                    <div class="border-demo rounded-top">.rounded-top</div>
+                    <div class="border-demo rounded-end">.rounded-end</div>
+                    <div class="border-demo rounded-bottom">.rounded-bottom</div>
+                    <div class="border-demo rounded-start">.rounded-start</div>
+                </div>
+
+                <h5>Sin bordes</h5>
+                <div class="mb-3">
+                    <div class="border-demo border border-0">.border-0</div>
+                    <div class="border-demo border border-top-0">.border-top-0</div>
+                    <div class="border-demo border border-end-0">.border-end-0</div>
+                    <div class="border-demo border border-bottom-0">.border-bottom-0</div>
+                    <div class="border-demo border border-start-0">.border-start-0</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Bordes básicos --&gt;<br>
+            &lt;div class="border"&gt;.border&lt;/div&gt;<br>
+            &lt;div class="border-0"&gt;.border-0&lt;/div&gt;<br><br>
+            
+            &lt;!-- Bordes por lados --&gt;<br>
+            &lt;div class="border-top"&gt;.border-top&lt;/div&gt;<br>
+            &lt;div class="border-start"&gt;.border-start&lt;/div&gt;<br><br>
+            
+            &lt;!-- Anchos de borde --&gt;<br>
+            &lt;div class="border border-2"&gt;.border-2&lt;/div&gt;<br>
+            &lt;div class="border border-5"&gt;.border-5&lt;/div&gt;<br><br>
+            
+            &lt;!-- Radio de borde --&gt;<br>
+            &lt;div class="rounded"&gt;.rounded&lt;/div&gt;<br>
+            &lt;div class="rounded-circle"&gt;.rounded-circle&lt;/div&gt;<br>
+            &lt;div class="rounded-pill"&gt;.rounded-pill&lt;/div&gt;<br><br>
+            
+            &lt;!-- Remover bordes --&gt;<br>
+            &lt;div class="border border-top-0"&gt;.border-top-0&lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Sombras -->
+    <section class="content-section">
+        <h2> Utilidades de Sombra</h2>
+        <p>Clases para agregar sombras a los elementos.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section text-center">
+                <h5>Sombras estándar</h5>
+                <div class="mb-4">
+                    <div class="shadow-demo shadow-none">.shadow-none</div>
+                    <div class="shadow-demo shadow-sm">.shadow-sm</div>
+                    <div class="shadow-demo shadow">.shadow</div>
+                    <div class="shadow-demo shadow-lg">.shadow-lg</div>
+                </div>
+
+                <h5>Sombras con colores</h5>
+                <div class="mb-4">
+                    <div class="shadow-demo shadow" style="box-shadow: 0 .5rem 1rem rgba(13, 110, 253, .25) !important;">
+                        .shadow-primary
+                    </div>
+                    <div class="shadow-demo shadow" style="box-shadow: 0 .5rem 1rem rgba(25, 135, 84, .25) !important;">
+                        .shadow-success
+                    </div>
+                    <div class="shadow-demo shadow" style="box-shadow: 0 .5rem 1rem rgba(220, 53, 69, .25) !important;">
+                        .shadow-danger
+                    </div>
+                </div>
+
+                <h5>Sombras en hover</h5>
+                <div class="mb-4">
+                    <div class="shadow-demo shadow-sm hover-shadow" 
+                         style="cursor: pointer; transition: all 0.3s ease;">
+                        Pasa el cursor
+                    </div>
+                </div>
+
+                <h5>Sombras internas</h5>
+                <div class="mb-4">
+                    <div class="shadow-demo" style="box-shadow: inset 0 2px 4px rgba(0,0,0,.15);">
+                        Sombra interna
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Sombras estándar --&gt;<br>
+            &lt;div class="shadow-none"&gt;.shadow-none&lt;/div&gt;<br>
+            &lt;div class="shadow-sm"&gt;.shadow-sm&lt;/div&gt;<br>
+            &lt;div class="shadow"&gt;.shadow&lt;/div&gt;<br>
+            &lt;div class="shadow-lg"&gt;.shadow-lg&lt;/div&gt;<br><br>
+            
+            &lt;!-- Sombra en hover --&gt;<br>
+            &lt;div class="shadow-sm hover-shadow" style="transition: all 0.3s ease;"&gt;<br>
+            &nbsp;&nbsp;Elemento con sombra hover<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;.hover-shadow:hover {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;box-shadow: 0 .5rem 1rem rgba(0,0,0,.15) !important;<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/style&gt;
+        </div>
+    </section>
+
+    <!-- Display -->
+    <section class="content-section">
+        <h2> Utilidades de Display</h2>
+        <p>Clases para controlar la visualización de elementos.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section">
+                <h5>Display básico</h5>
+                <div class="mb-3">
+                    <div class="d-inline p-2 bg-primary text-white">.d-inline</div>
+                    <div class="d-inline p-2 bg-dark text-white">.d-inline</div>
+                </div>
+
+                <div class="mb-3">
+                    <div class="d-block p-2 bg-primary text-white">.d-block</div>
+                    <div class="d-block p-2 bg-dark text-white">.d-block</div>
+                </div>
+
+                <h5>Display flex</h5>
+                <div class="d-flex p-2 bg-light mb-3">
+                    <div class="p-2 bg-primary text-white">Flex item</div>
+                    <div class="p-2 bg-dark text-white">Flex item</div>
+                    <div class="p-2 bg-primary text-white">Flex item</div>
+                </div>
+
+                <div class="d-inline-flex p-2 bg-light mb-3">
+                    <div class="p-2 bg-primary text-white">Inline flex</div>
+                    <div class="p-2 bg-dark text-white">Inline flex</div>
+                </div>
+
+                <h5>Display responsive</h5>
+                <div class="mb-3">
+                    <div class="d-sm-none d-md-block p-2 bg-warning text-dark">
+                        Visible en md y superior
+                    </div>
+                    <div class="d-none d-sm-block p-2 bg-info text-dark">
+                        Visible en sm y superior
+                    </div>
+                    <div class="d-lg-none p-2 bg-danger text-white">
+                        Oculto en lg y superior
+                    </div>
+                </div>
+
+                <h5>Ocultar elementos</h5>
+                <div class="mb-3">
+                    <div class="d-none p-2 bg-secondary text-white">.d-none (siempre oculto)</div>
+                    <div class="d-sm-none p-2 bg-secondary text-white">.d-sm-none (oculto en sm+)</div>
+                    <div class="invisible p-2 bg-secondary text-white">.invisible (oculto pero ocupa espacio)</div>
+                </div>
+
+                <h5>Display en impresión</h5>
+                <div class="mb-3">
+                    <div class="d-print-block p-2 bg-light border">
+                        Visible solo al imprimir (.d-print-block)
+                    </div>
+                    <div class="d-none d-print-block p-2 bg-light border mt-2">
+                        Oculto en pantalla, visible al imprimir
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Display básico --&gt;<br>
+            &lt;div class="d-inline"&gt;.d-inline&lt;/div&gt;<br>
+            &lt;div class="d-block"&gt;.d-block&lt;/div&gt;<br>
+            &lt;div class="d-flex"&gt;.d-flex&lt;/div&gt;<br>
+            &lt;div class="d-inline-flex"&gt;.d-inline-flex&lt;/div&gt;<br><br>
+            
+            &lt;!-- Display responsive --&gt;<br>
+            &lt;div class="d-none d-md-block"&gt;Visible en md+&lt;/div&gt;<br>
+            &lt;div class="d-block d-sm-none"&gt;Visible solo en xs&lt;/div&gt;<br><br>
+            
+            &lt;!-- Ocultar elementos --&gt;<br>
+            &lt;div class="d-none"&gt;Oculto siempre&lt;/div&gt;<br>
+            &lt;div class="invisible"&gt;Invisible pero ocupa espacio&lt;/div&gt;<br><br>
+            
+            &lt;!-- Display para impresión --&gt;<br>
+            &lt;div class="d-print-block"&gt;Visible al imprimir&lt;/div&gt;<br>
+            &lt;div class="d-none d-print-block"&gt;Oculto en pantalla, visible al imprimir&lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Flexbox -->
+    <section class="content-section">
+        <h2> Utilidades de Flexbox</h2>
+        <p>Clases para controlar el diseño flexbox.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section">
+                <h5>Dirección flex</h5>
+                <div class="d-flex flex-row mb-3 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.flex-row</div>
+                    <div class="p-2 bg-dark text-white">Flex item</div>
+                </div>
+                <div class="d-flex flex-row-reverse mb-3 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.flex-row-reverse</div>
+                    <div class="p-2 bg-dark text-white">Flex item</div>
+                </div>
+                <div class="d-flex flex-column mb-3 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.flex-column</div>
+                    <div class="p-2 bg-dark text-white">Flex item</div>
+                </div>
+                <div class="d-flex flex-column-reverse mb-3 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.flex-column-reverse</div>
+                    <div class="p-2 bg-dark text-white">Flex item</div>
+                </div>
+
+                <h5>Justify content</h5>
+                <div class="d-flex justify-content-start mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.justify-content-start</div>
+                </div>
+                <div class="d-flex justify-content-center mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.justify-content-center</div>
+                </div>
+                <div class="d-flex justify-content-end mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.justify-content-end</div>
+                </div>
+                <div class="d-flex justify-content-between mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.justify-content-between</div>
+                    <div class="p-2 bg-dark text-white">Between</div>
+                </div>
+                <div class="d-flex justify-content-around mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.justify-content-around</div>
+                    <div class="p-2 bg-dark text-white">Around</div>
+                </div>
+
+                <h5>Align items</h5>
+                <div class="d-flex align-items-start mb-2 bg-light p-2" style="height: 80px;">
+                    <div class="p-2 bg-primary text-white">.align-items-start</div>
+                </div>
+                <div class="d-flex align-items-center mb-2 bg-light p-2" style="height: 80px;">
+                    <div class="p-2 bg-primary text-white">.align-items-center</div>
+                </div>
+                <div class="d-flex align-items-end mb-2 bg-light p-2" style="height: 80px;">
+                    <div class="p-2 bg-primary text-white">.align-items-end</div>
+                </div>
+
+                <h5>Align self</h5>
+                <div class="d-flex bg-light p-2 mb-3" style="height: 100px;">
+                    <div class="align-self-start p-2 bg-primary text-white">.align-self-start</div>
+                    <div class="align-self-center p-2 bg-dark text-white">.align-self-center</div>
+                    <div class="align-self-end p-2 bg-primary text-white">.align-self-end</div>
+                </div>
+
+                <h5>Wrap</h5>
+                <div class="d-flex flex-nowrap mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.flex-nowrap</div>
+                    <div class="p-2 bg-dark text-white">Item</div>
+                    <div class="p-2 bg-primary text-white">Item</div>
+                </div>
+                <div class="d-flex flex-wrap mb-2 bg-light p-2">
+                    <div class="p-2 bg-primary text-white">.flex-wrap</div>
+                    <div class="p-2 bg-dark text-white">Item</div>
+                    <div class="p-2 bg-primary text-white">Item</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Dirección flex --&gt;<br>
+            &lt;div class="d-flex flex-row"&gt;.flex-row&lt;/div&gt;<br>
+            &lt;div class="d-flex flex-column"&gt;.flex-column&lt;/div&gt;<br><br>
+            
+            &lt;!-- Justify content --&gt;<br>
+            &lt;div class="d-flex justify-content-center"&gt;.justify-content-center&lt;/div&gt;<br>
+            &lt;div class="d-flex justify-content-between"&gt;.justify-content-between&lt;/div&gt;<br><br>
+            
+            &lt;!-- Align items --&gt;<br>
+            &lt;div class="d-flex align-items-center"&gt;.align-items-center&lt;/div&gt;<br>
+            &lt;div class="d-flex align-items-end"&gt;.align-items-end&lt;/div&gt;<br><br>
+            
+            &lt;!-- Align self --&gt;<br>
+            &lt;div class="align-self-start"&gt;.align-self-start&lt;/div&gt;<br>
+            &lt;div class="align-self-center"&gt;.align-self-center&lt;/div&gt;<br><br>
+            
+            &lt;!-- Wrap --&gt;<br>
+            &lt;div class="d-flex flex-wrap"&gt;.flex-wrap&lt;/div&gt;<br>
+            &lt;div class="d-flex flex-nowrap"&gt;.flex-nowrap&lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Utilidades interactivas -->
+    <section class="content-section">
+        <h2> Utilidades Interactivas</h2>
+        <p>Clases para interacciones y efectos especiales.</p>
+
+        <div class="utility-demo">
+            <div class="demo-section">
+                <h5>Interacciones de cursor</h5>
+                <div class="mb-3">
+                    <p class="p-2 bg-light"><span class="cursor-auto">.cursor-auto</span></p>
+                    <p class="p-2 bg-light"><span class="cursor-pointer" style="cursor: pointer;">.cursor-pointer</span></p>
+                    <p class="p-2 bg-light"><span class="cursor-wait" style="cursor: wait;">.cursor-wait</span></p>
+                    <p class="p-2 bg-light"><span class="cursor-text" style="cursor: text;">.cursor-text</span></p>
+                    <p class="p-2 bg-light"><span class="cursor-move" style="cursor: move;">.cursor-move</span></p>
+                    <p class="p-2 bg-light"><span class="cursor-not-allowed" style="cursor: not-allowed;">.cursor-not-allowed</span></p>
+                </div>
+
+                <h5>Selección de usuario</h5>
+                <div class="mb-3">
+                    <p class="p-2 bg-light user-select-all">.user-select-all (selecciona todo)</p>
+                    <p class="p-2 bg-light user-select-auto">.user-select-auto (automático)</p>
+                    <p class="p-2 bg-light user-select-none">.user-select-none (no seleccionable)</p>
+                </div>
+
+                <h5>Pointer events</h5>
+                <div class="mb-3">
+                    <p class="p-2 bg-light pe-auto">.pe-auto (eventos activados)</p>
+                    <p class="p-2 bg-light pe-none">.pe-none (eventos desactivados)</p>
+                </div>
+
+                <h5>Overflow</h5>
+                <div class="mb-3">
+                    <div class="p-2 bg-light overflow-auto" style="height: 100px;">
+                        <div style="height: 200px; background: linear-gradient(45deg, #0d6efd, #6f42c1);" class="text-white p-3">
+                            .overflow-auto<br>Contenido que excede el contenedor
+                        </div>
+                    </div>
+                </div>
+
+                <h5>Position</h5>
+                <div class="position-relative bg-light p-4 mb-3" style="height: 150px;">
+                    <div class="position-absolute top-0 start-0 p-2 bg-primary text-white">.top-0 .start-0</div>
+                    <div class="position-absolute top-0 end-0 p-2 bg-dark text-white">.top-0 .end-0</div>
+                    <div class="position-absolute top-50 start-50 translate-middle p-2 bg-success text-white">
+                        .top-50 .start-50 .translate-middle
+                    </div>
+                    <div class="position-absolute bottom-0 start-0 p-2 bg-warning text-dark">.bottom-0 .start-0</div>
+                    <div class="position-absolute bottom-0 end-0 p-2 bg-info text-dark">.bottom-0 .end-0</div>
+                </div>
+
+                <h5>Visibilidad</h5>
+                <div class="mb-3">
+                    <div class="p-2 bg-light visible">.visible</div>
+                    <div class="p-2 bg-light invisible">.invisible</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Cursor --&gt;<br>
+            &lt;div style="cursor: pointer;"&gt;Cursor pointer&lt;/div&gt;<br>
+            &lt;div style="cursor: not-allowed;"&gt;Cursor not-allowed&lt;/div&gt;<br><br>
+            
+            &lt;!-- Selección de usuario --&gt;<br>
+            &lt;div class="user-select-all"&gt;Selecciona todo&lt;/div&gt;<br>
+            &lt;div class="user-select-none"&gt;No seleccionable&lt;/div&gt;<br><br>
+            
+            &lt;!-- Pointer events --&gt;<br>
+            &lt;div class="pe-auto"&gt;Eventos activados&lt;/div&gt;<br>
+            &lt;div class="pe-none"&gt;Eventos desactivados&lt;/div&gt;<br><br>
+            
+            &lt;!-- Position --&gt;<br>
+            &lt;div class="position-relative" style="height: 200px;"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="position-absolute top-0 start-0"&gt;Esquina superior izquierda&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="position-absolute top-50 start-50 translate-middle"&gt;Centro&lt;/div&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Visibilidad --&gt;<br>
+            &lt;div class="visible"&gt;Visible&lt;/div&gt;<br>
+            &lt;div class="invisible"&gt;Invisible&lt;/div&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Efectos interactivos para utilidades
+  document.addEventListener('DOMContentLoaded', function() {
+      // Efecto hover para sombras
+      const hoverShadow = document.querySelector('.hover-shadow');
+      if (hoverShadow) {
+          hoverShadow.addEventListener('mouseenter', function() {
+              this.style.boxShadow = '0 .5rem 1rem rgba(0,0,0,.15)';
+          });
+          hoverShadow.addEventListener('mouseleave', function() {
+              this.style.boxShadow = '';
+          });
+      }
+
+      // Demo de cursor interactivo
+      const cursorDemos = document.querySelectorAll('[class*="cursor-"]');
+      cursorDemos.forEach(demo => {
+          demo.addEventListener('click', function() {
+              alert(`Cursor: ${this.className}`);
+          });
+      });
+
+      // Demo de selección de usuario
+      const userSelectAll = document.querySelector('.user-select-all');
+      if (userSelectAll) {
+          userSelectAll.addEventListener('click', function() {
+              const selection = window.getSelection();
+              const range = document.createRange();
+              range.selectNodeContents(this);
+              selection.removeAllRanges();
+              selection.addRange(range);
+          });
+      }
+
+      // Demo de pointer events
+      const peNone = document.querySelector('.pe-none');
+      if (peNone) {
+          peNone.addEventListener('click', function(e) {
+              e.preventDefault();
+              alert('Este elemento tiene eventos desactivados (pe-none)');
+          });
+      }
+  });
+
+  // Función para mostrar información de utilidad
+  function showUtilityInfo(utilityClass) {
+      const info = {
+          'm-1': 'Margin: 0.25rem en todos los lados',
+          'p-2': 'Padding: 0.5rem en todos los lados',
+          'text-primary': 'Color de texto primario',
+          'bg-warning': 'Color de fondo de advertencia',
+          'border': 'Borde estándar',
+          'shadow': 'Sombra estándar',
+          'd-flex': 'Display flex',
+          'justify-content-center': 'Centrado horizontal'
+      };
+
+      const message = info[utilityClass] || `Clase: ${utilityClass}`;
+      alert(message);
+  }
+
+  // Asignar eventos de clic a los ejemplos
+  document.querySelectorAll('.spacing-demo, .border-demo, .shadow-demo').forEach(element => {
+      element.addEventListener('click', function() {
+          const classes = this.className.split(' ').find(cls => 
+              cls.startsWith('m-') || cls.startsWith('p-') || 
+              cls.startsWith('border') || cls.startsWith('shadow') ||
+              cls.startsWith('rounded')
+          );
+          if (classes) {
+              showUtilityInfo(classes);
+          }
+      });
+  });
+</script>
+
+</body>
+</html>

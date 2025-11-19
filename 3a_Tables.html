@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .table-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Tables en Bootstrap</h1>
+        <p>Tablas responsivas y estilizadas</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Tabla básica -->
+    <section class="content-section">
+        <h2> Tabla Básica</h2>
+        <p>Tabla simple con la clase <code>.table</code>.</p>
+
+        <div class="table-demo">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Ciudad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ana García</td>
+                        <td>ana@email.com</td>
+                        <td>Madrid</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Carlos López</td>
+                        <td>carlos@email.com</td>
+                        <td>Barcelona</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>María Rodríguez</td>
+                        <td>maria@email.com</td>
+                        <td>Valencia</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;table class="table"&gt;<br>
+            &nbsp;&nbsp;&lt;thead&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Nombre&lt;/th&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;<br>
+            &nbsp;&nbsp;&lt;/thead&gt;<br>
+            &nbsp;&nbsp;&lt;tbody&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;Ana&lt;/td&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/tr&gt;<br>
+            &nbsp;&nbsp;&lt;/tbody&gt;<br>
+            &lt;/table&gt;
+        </div>
+    </section>
+
+    <!-- Tabla con rayas -->
+    <section class="content-section">
+        <h2> Tabla con Rayas</h2>
+        <p>Agrega rayas alternadas con <code>.table-striped</code>.</p>
+
+        <div class="table-demo">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Laptop</td>
+                        <td>$999</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>Mouse</td>
+                        <td>$25</td>
+                        <td>50</td>
+                    </tr>
+                    <tr>
+                        <td>Teclado</td>
+                        <td>$75</td>
+                        <td>30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;table class="table table-striped"&gt;<br>
+            <span class="text-muted">&lt;!-- Filas con colores alternados --&gt;</span><br>
+            &lt;/table&gt;
+        </div>
+    </section>
+
+    <!-- Tabla con bordes -->
+    <section class="content-section">
+        <h2> Tabla con Bordes</h2>
+        <p>Agrega bordes a todas las celdas con <code>.table-bordered</code>.</p>
+
+        <div class="table-demo">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Mes</th>
+                        <th>Ventas</th>
+                        <th>Ganancias</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Enero</td>
+                        <td>$5,000</td>
+                        <td>$1,200</td>
+                    </tr>
+                    <tr>
+                        <td>Febrero</td>
+                        <td>$6,200</td>
+                        <td>$1,500</td>
+                    </tr>
+                    <tr>
+                        <td>Marzo</td>
+                        <td>$7,800</td>
+                        <td>$2,100</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;table class="table table-bordered"&gt;<br>
+            <span class="text-muted">&lt;!-- Bordes en todas las celdas --&gt;</span><br>
+            &lt;/table&gt;
+        </div>
+    </section>
+
+    <!-- Tabla hover -->
+    <section class="content-section">
+        <h2> Tabla Hover</h2>
+        <p>Efecto hover en las filas con <code>.table-hover</code>.</p>
+
+        <div class="table-demo">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Rol</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>admin</td>
+                        <td>Administrador</td>
+                        <td><span class="badge bg-success">Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td>user1</td>
+                        <td>Usuario</td>
+                        <td><span class="badge bg-success">Activo</span></td>
+                    </tr>
+                    <tr>
+                        <td>user2</td>
+                        <td>Editor</td>
+                        <td><span class="badge bg-warning">Inactivo</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;table class="table table-hover"&gt;<br>
+            <span class="text-muted">&lt;!-- Efecto hover en filas --&gt;</span><br>
+            &lt;/table&gt;
+        </div>
+    </section>
+
+    <!-- Tabla responsive -->
+    <section class="content-section">
+        <h2> Tabla Responsive</h2>
+        <p>Hace la tabla desplazable horizontalmente en móviles.</p>
+
+        <div class="table-demo">
+            <div class="table-responsive">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre Completo</th>
+                            <th>Email</th>
+                            <th>Teléfono</th>
+                            <th>Dirección</th>
+                            <th>Ciudad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Ana García López</td>
+                            <td>ana.garcia@email.com</td>
+                            <td>+34 600 123 456</td>
+                            <td>Calle Principal 123</td>
+                            <td>Madrid</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Carlos Martínez Ruiz</td>
+                            <td>carlos.martinez@email.com</td>
+                            <td>+34 611 234 567</td>
+                            <td>Avenida Central 456</td>
+                            <td>Barcelona</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="table-responsive"&gt;<br>
+            &nbsp;&nbsp;&lt;table class="table"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-muted">&lt;!-- Contenido de la tabla --&gt;</span><br>
+            &nbsp;&nbsp;&lt;/table&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Tabla coloreada -->
+    <section class="content-section">
+        <h2> Tabla con Colores</h2>
+        <p>Filas y celdas con colores contextuales.</p>
+
+        <div class="table-demo">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Estado</th>
+                        <th>Descripción</th>
+                        <th>Prioridad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-success">
+                        <td>Completado</td>
+                        <td>Tarea finalizada</td>
+                        <td>Baja</td>
+                    </tr>
+                    <tr class="table-warning">
+                        <td>Pendiente</td>
+                        <td>En espera de revisión</td>
+                        <td>Media</td>
+                    </tr>
+                    <tr class="table-danger">
+                        <td>Error</td>
+                        <td>Problema crítico</td>
+                        <td>Alta</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;tr class="table-success"&gt;...&lt;/tr&gt;<br>
+            &lt;tr class="table-warning"&gt;...&lt;/tr&gt;<br>
+            &lt;tr class="table-danger"&gt;...&lt;/tr&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+</script>
+
+</body>
+</html>

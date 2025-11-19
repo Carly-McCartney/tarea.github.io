@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tooltip - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .tooltip-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .tooltip-example {
+            margin: 0.5rem;
+            padding: 0.5rem 1rem;
+        }
+        .demo-section {
+            padding: 2rem;
+            margin: 1rem 0;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.375rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Tooltip en Bootstrap</h1>
+        <p>Información contextual en pequeños popups</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Tooltip básico -->
+    <section class="content-section">
+        <h2> Tooltip Básico</h2>
+        <p>Tooltips simples en diferentes elementos.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section text-center">
+                <button type="button" class="btn btn-secondary tooltip-example" data-bs-toggle="tooltip" data-bs-placement="top" title="Tooltip en la parte superior">
+                    Tooltip arriba
+                </button>
+                <button type="button" class="btn btn-secondary tooltip-example" data-bs-toggle="tooltip" data-bs-placement="right" title="Tooltip en el lado derecho">
+                    Tooltip derecha
+                </button>
+                <button type="button" class="btn btn-secondary tooltip-example" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Tooltip en la parte inferior">
+                    Tooltip abajo
+                </button>
+                <button type="button" class="btn btn-secondary tooltip-example" data-bs-toggle="tooltip" data-bs-placement="left" title="Tooltip en el lado izquierdo">
+                    Tooltip izquierda
+                </button>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;button data-bs-toggle="tooltip" data-bs-placement="top" title="Tooltip arriba"&gt;<br>
+            &nbsp;&nbsp;Tooltip arriba<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;button data-bs-toggle="tooltip" data-bs-placement="right" title="Tooltip derecha"&gt;<br>
+            &nbsp;&nbsp;Tooltip derecha<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;button data-bs-toggle="tooltip" data-bs-placement="bottom" title="Tooltip abajo"&gt;<br>
+            &nbsp;&nbsp;Tooltip abajo<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;button data-bs-toggle="tooltip" data-bs-placement="left" title="Tooltip izquierda"&gt;<br>
+            &nbsp;&nbsp;Tooltip izquierda<br>
+            &lt;/button&gt;
+        </div>
+    </section>
+
+    <!-- Tooltip en enlaces -->
+    <section class="content-section">
+        <h2> Tooltip en Enlaces</h2>
+        <p>Tooltips aplicados a elementos de enlace.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section">
+                <p>Pasa el cursor sobre los enlaces para ver los tooltips:</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Enlace a la página de inicio" class="text-decoration-none">
+                         Inicio
+                    </a>
+                    <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Información sobre nuestros servicios" class="text-decoration-none">
+                         Servicios
+                    </a>
+                    <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Formulario de contacto" class="text-decoration-none">
+                         Contacto
+                    </a>
+                    <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Preguntas frecuentes" class="text-decoration-none">
+                         FAQ
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;a href="#" data-bs-toggle="tooltip" title="Descripción del enlace"&gt;<br>
+            &nbsp;&nbsp;Texto del enlace<br>
+            &lt;/a&gt;<br><br>
+            
+            &lt;a href="#" data-bs-toggle="tooltip" title="Información adicional"&gt;<br>
+            &nbsp;&nbsp;Otro enlace<br>
+            &lt;/a&gt;
+        </div>
+    </section>
+
+    <!-- Tooltip personalizado -->
+    <section class="content-section">
+        <h2> Tooltip Personalizado</h2>
+        <p>Tooltips con contenido HTML personalizado.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section text-center">
+                <button type="button" class="btn btn-primary tooltip-example" data-bs-toggle="tooltip" data-bs-html="true" title="<em>Texto en cursiva</em> <br> <strong>Texto en negrita</strong> <br> <u>Texto subrayado</u>">
+                    Tooltip con HTML
+                </button>
+                
+                <button type="button" class="btn btn-success tooltip-example" data-bs-toggle="tooltip" data-bs-custom-class="custom-tooltip" title="Tooltip con clase personalizada">
+                    Tooltip personalizado
+                </button>
+                
+                <span class="badge bg-warning text-dark tooltip-example" data-bs-toggle="tooltip" title="¡Este es un badge con tooltip!">
+                    Badge con tooltip
+                </span>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Tooltip con HTML --&gt;<br>
+            &lt;button data-bs-toggle="tooltip" data-bs-html="true" <br>
+            &nbsp;&nbsp;title="&lt;em&gt;Texto en cursiva&lt;/em&gt; &lt;br&gt; &lt;strong&gt;Texto en negrita&lt;/strong&gt;"&gt;<br>
+            &nbsp;&nbsp;Tooltip con HTML<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;!-- Tooltip con clase personalizada --&gt;<br>
+            &lt;button data-bs-toggle="tooltip" data-bs-custom-class="custom-tooltip" title="Tooltip personalizado"&gt;<br>
+            &nbsp;&nbsp;Tooltip personalizado<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;!-- Tooltip en badge --&gt;<br>
+            &lt;span class="badge bg-warning" data-bs-toggle="tooltip" title="¡Tooltip en badge!"&gt;<br>
+            &nbsp;&nbsp;Badge con tooltip<br>
+            &lt;/span&gt;
+        </div>
+    </section>
+
+    <!-- Tooltip con delay -->
+    <section class="content-section">
+        <h2> Tooltip con Delay</h2>
+        <p>Tooltips que aparecen después de un tiempo determinado.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section text-center">
+                <button type="button" class="btn btn-info tooltip-example" data-bs-toggle="tooltip" data-bs-delay='{"show":500, "hide":100}' title="Aparece después de 500ms">
+                    Delay 500ms
+                </button>
+                
+                <button type="button" class="btn btn-info tooltip-example" data-bs-toggle="tooltip" data-bs-delay='{"show":1000, "hide":200}' title="Aparece después de 1 segundo">
+                    Delay 1 segundo
+                </button>
+                
+                <button type="button" class="btn btn-info tooltip-example" data-bs-toggle="tooltip" data-bs-delay='{"show":2000, "hide":300}' title="Aparece después de 2 segundos">
+                    Delay 2 segundos
+                </button>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;button data-bs-toggle="tooltip" <br>
+            &nbsp;&nbsp;data-bs-delay='{"show":500, "hide":100}' <br>
+            &nbsp;&nbsp;title="Tooltip con delay"&gt;<br>
+            &nbsp;&nbsp;Delay 500ms<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;button data-bs-toggle="tooltip" <br>
+            &nbsp;&nbsp;data-bs-delay='{"show":1000, "hide":200}' <br>
+            &nbsp;&nbsp;title="Tooltip con delay"&gt;<br>
+            &nbsp;&nbsp;Delay 1 segundo<br>
+            &lt;/button&gt;
+        </div>
+    </section>
+
+    <!-- Tooltip deshabilitado -->
+    <section class="content-section">
+        <h2> Tooltip Deshabilitado</h2>
+        <p>Elementos deshabilitados que aún muestran tooltips.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section text-center">
+                <button type="button" class="btn btn-primary tooltip-example" disabled data-bs-toggle="tooltip" title="Botón deshabilitado con tooltip">
+                    Botón deshabilitado
+                </button>
+                
+                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip" title="Elemento deshabilitado">
+                    <button class="btn btn-secondary tooltip-example" style="pointer-events: none;" type="button" disabled>
+                        Elemento con overlay
+                    </button>
+                </span>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Botón deshabilitado con tooltip --&gt;<br>
+            &lt;button disabled data-bs-toggle="tooltip" title="Botón deshabilitado"&gt;<br>
+            &nbsp;&nbsp;Botón deshabilitado<br>
+            &lt;/button&gt;<br><br>
+            
+            &lt;!-- Elemento con overlay deshabilitado --&gt;<br>
+            &lt;span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip" title="Elemento deshabilitado"&gt;<br>
+            &nbsp;&nbsp;&lt;button class="btn" style="pointer-events: none;" disabled&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Elemento con overlay<br>
+            &nbsp;&nbsp;&lt;/button&gt;<br>
+            &lt;/span&gt;
+        </div>
+    </section>
+
+    <!-- Tooltip en formularios -->
+    <section class="content-section">
+        <h2> Tooltip en Formularios</h2>
+        <p>Tooltips aplicados a elementos de formulario para ayudar al usuario.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section">
+                <form>
+                    <div class="mb-3">
+                        <label for="username" class="form-label">
+                            Usuario 
+                            <span class="text-primary" data-bs-toggle="tooltip" title="Tu nombre de usuario debe tener entre 3-20 caracteres">ℹ️</span>
+                        </label>
+                        <input type="text" class="form-control" id="username" data-bs-toggle="tooltip" data-bs-placement="right" title="Ejemplo: carla_2024">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="password" class="form-label">
+                            Contraseña
+                            <span class="text-primary" data-bs-toggle="tooltip" title="La contraseña debe tener al menos 8 caracteres, incluyendo números y letras">ℹ️</span>
+                        </label>
+                        <input type="password" class="form-control" id="password" data-bs-toggle="tooltip" data-bs-placement="right" title="Usa una contraseña segura">
+                    </div>
+                    
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="terms" data-bs-toggle="tooltip" title="Debes aceptar los términos y condiciones">
+                        <label class="form-check-label" for="terms">
+                            Acepto los términos y condiciones
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" data-bs-toggle="tooltip" title="Haz clic para enviar el formulario">
+                        Enviar formulario
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="mb-3"&gt;<br>
+            &nbsp;&nbsp;&lt;label class="form-label"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Usuario<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;span data-bs-toggle="tooltip" title="Información del campo"&gt;ℹ️&lt;/span&gt;<br>
+            &nbsp;&nbsp;&lt;/label&gt;<br>
+            &nbsp;&nbsp;&lt;input type="text" class="form-control" data-bs-toggle="tooltip" title="Ejemplo de entrada"&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;div class="form-check"&gt;<br>
+            &nbsp;&nbsp;&lt;input type="checkbox" class="form-check-input" data-bs-toggle="tooltip" title="Debes marcar esta casilla"&gt;<br>
+            &nbsp;&nbsp;&lt;label class="form-check-label"&gt;Términos y condiciones&lt;/label&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Tooltip con JavaScript -->
+    <section class="content-section">
+        <h2> Tooltip con JavaScript</h2>
+        <p>Inicialización y configuración de tooltips mediante JavaScript.</p>
+
+        <div class="tooltip-demo">
+            <div class="demo-section text-center">
+                <button type="button" class="btn btn-warning tooltip-example" id="jsTooltip">
+                    Tooltip con JS
+                </button>
+                
+                <button type="button" class="btn btn-danger tooltip-example" id="dynamicTooltip">
+                    Tooltip dinámico
+                </button>
+                
+                <div class="mt-3">
+                    <button type="button" class="btn btn-outline-primary" onclick="toggleAllTooltips()">
+                        Alternar todos los tooltips
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;button id="jsTooltip"&gt;Tooltip con JS&lt;/button&gt;<br>
+            &lt;button id="dynamicTooltip"&gt;Tooltip dinámico&lt;/button&gt;<br><br>
+            
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Inicializar tooltip con JavaScript<br>
+            &nbsp;&nbsp;const tooltip = new bootstrap.Tooltip(document.getElementById('jsTooltip'), {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;title: 'Tooltip inicializado con JS',<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;placement: 'top'<br>
+            &nbsp;&nbsp;});<br><br>
+            
+            &nbsp;&nbsp;// Tooltip dinámico<br>
+            &nbsp;&nbsp;const dynamicTooltip = new bootstrap.Tooltip(document.getElementById('dynamicTooltip'), {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;title: 'Contenido dinámico',<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;trigger: 'click'<br>
+            &nbsp;&nbsp;});<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Inicializar todos los tooltips
+  document.addEventListener('DOMContentLoaded', function() {
+      // Tooltips con data attributes (se inicializan automáticamente)
+      const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+      const tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl);
+      });
+
+      // Tooltip con JavaScript
+      const jsTooltip = new bootstrap.Tooltip(document.getElementById('jsTooltip'), {
+          title: '¡Este tooltip fue inicializado con JavaScript!',
+          placement: 'top',
+          trigger: 'hover'
+      });
+
+      // Tooltip dinámico
+      const dynamicTooltip = new bootstrap.Tooltip(document.getElementById('dynamicTooltip'), {
+          title: 'Tooltip dinámico - Haz clic para ver',
+          placement: 'bottom',
+          trigger: 'click'
+      });
+
+      // Eventos de tooltip
+      const tooltipElements = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+      tooltipElements.forEach(element => {
+          element.addEventListener('show.bs.tooltip', function() {
+              console.log('Tooltip mostrándose:', this.getAttribute('title'));
+          });
+          element.addEventListener('shown.bs.tooltip', function() {
+              console.log('Tooltip mostrado:', this.getAttribute('title'));
+          });
+          element.addEventListener('hide.bs.tooltip', function() {
+              console.log('Tooltip ocultándose:', this.getAttribute('title'));
+          });
+          element.addEventListener('hidden.bs.tooltip', function() {
+              console.log('Tooltip ocultado:', this.getAttribute('title'));
+          });
+      });
+  });
+
+  // Función para alternar todos los tooltips
+  function toggleAllTooltips() {
+      const tooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+      tooltips.forEach(tooltip => {
+          const bsTooltip = bootstrap.Tooltip.getInstance(tooltip);
+          if (bsTooltip) {
+              bsTooltip.toggle();
+          }
+      });
+  }
+</script>
+
+</body>
+</html>

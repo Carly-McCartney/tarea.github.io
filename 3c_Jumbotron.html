@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jumbotron - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .jumbotron-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .custom-jumbotron {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Jumbotron en Bootstrap</h1>
+        <p>Componente para contenido destacado</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Introducción -->
+    <section class="content-section">
+        <h2> ¿Qué es un Jumbotron?</h2>
+        <p>En Bootstrap 5, el Jumbotron se reemplaza por utilidades de espaciado y clases de fondo para crear componentes similares.</p>
+        
+        <div class="alert alert-info" role="alert">
+            <strong> Nota:</strong> Bootstrap 5 eliminó la clase .jumbotron. Ahora se usa combinaciones de utilidades.
+        </div>
+    </section>
+
+    <!-- Jumbotron básico -->
+    <section class="content-section">
+        <h2> Jumbotron Básico</h2>
+        <p>Crea un jumbotron simple con utilidades de espaciado.</p>
+
+        <div class="jumbotron-demo">
+            <div class="p-5 mb-4 bg-light rounded-3">
+                <div class="container-fluid py-5">
+                    <h1 class="display-5 fw-bold">¡Bienvenido!</h1>
+                    <p class="col-md-8 fs-4">Este es un jumbotron simple creado con utilidades de Bootstrap 5.</p>
+                    <button class="btn btn-primary btn-lg" type="button">Saber más</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="p-5 mb-4 bg-light rounded-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid py-5"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;h1 class="display-5 fw-bold"&gt;Título&lt;/h1&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;p class="col-md-8 fs-4"&gt;Descripción...&lt;/p&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="btn btn-primary btn-lg"&gt;Botón&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Jumbotron con color -->
+    <section class="content-section">
+        <h2> Jumbotron con Color</h2>
+        <p>Usa clases de color para crear jumbotrones más atractivos.</p>
+
+        <div class="jumbotron-demo">
+            <div class="p-5 mb-4 bg-primary text-white rounded-3">
+                <div class="container-fluid py-5">
+                    <h1 class="display-5 fw-bold">Jumbotron Azul</h1>
+                    <p class="col-md-8 fs-5">Con fondo primary y texto blanco para mejor contraste.</p>
+                    <button class="btn btn-outline-light btn-lg" type="button">Acción</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="p-5 mb-4 bg-primary text-white rounded-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid py-5"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;h1 class="display-5 fw-bold"&gt;Título&lt;/h1&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="btn btn-outline-light btn-lg"&gt;Botón&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Jumbotron personalizado -->
+    <section class="content-section">
+        <h2> Jumbotron Personalizado</h2>
+        <p>Combina utilidades para crear diseños únicos.</p>
+
+        <div class="jumbotron-demo">
+            <div class="p-5 mb-4 custom-jumbotron rounded-3">
+                <div class="container-fluid py-5 text-center">
+                    <h1 class="display-4 fw-bold">Oferta Especial</h1>
+                    <p class="fs-3">Descuento del 50% en todos los productos</p>
+                    <p class="fs-5">Válido hasta fin de mes</p>
+                    <button class="btn btn-warning btn-lg mt-3" type="button">Aprovechar Oferta</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;.custom-jumbotron {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;color: white;<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/style&gt;<br><br>
+            
+            &lt;div class="p-5 mb-4 custom-jumbotron rounded-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid py-5 text-center"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;h1 class="display-4 fw-bold"&gt;Título&lt;/h1&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Jumbotron con grid -->
+    <section class="content-section">
+        <h2> Jumbotron con Grid</h2>
+        <p>Incorpora el sistema grid dentro del jumbotron.</p>
+
+        <div class="jumbotron-demo">
+            <div class="p-5 mb-4 bg-success text-white rounded-3">
+                <div class="container-fluid py-5">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h1 class="display-5 fw-bold">Contenido Principal</h1>
+                            <p class="fs-5">Texto descriptivo que ocupa más espacio.</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <button class="btn btn-light btn-lg">Acción</button>
+                            <button class="btn btn-outline-light btn-lg ms-2">Más Info</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="p-5 mb-4 bg-success text-white rounded-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid py-5"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="row align-items-center"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="col-md-8"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Contenido&lt;/h1&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="col-md-4"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button&gt;Botón&lt;/button&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Jumbotron pequeño -->
+    <section class="content-section">
+        <h2> Jumbotron Pequeño</h2>
+        <p>Versiones más compactas para espacios reducidos.</p>
+
+        <div class="jumbotron-demo">
+            <div class="p-4 mb-4 bg-warning rounded-3">
+                <div class="container-fluid py-2">
+                    <h2 class="fw-bold">¡Atención!</h2>
+                    <p class="mb-0">Mensaje importante en un jumbotron compacto.</p>
+                </div>
+            </div>
+
+            <div class="p-3 mb-3 bg-info text-white rounded">
+                <div class="d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">Nueva actualización disponible</span>
+                    <button class="btn btn-sm btn-light">Actualizar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="p-4 mb-4 bg-warning rounded-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid py-2"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2 class="fw-bold"&gt;Título&lt;/h2&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;div class="p-3 bg-info text-white rounded"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="d-flex justify-content-between"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;span&gt;Mensaje&lt;/span&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button&gt;Acción&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+</script>
+
+</body>
+</html>

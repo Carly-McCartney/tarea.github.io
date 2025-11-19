@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdowns - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .dropdown-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .dropdown-example {
+            margin: 0.5rem;
+        }
+        .demo-section {
+            padding: 2rem;
+            margin: 1rem 0;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.375rem;
+        }
+        .dropdown-preview {
+            background: #e9ecef;
+            padding: 1rem;
+            border-radius: 0.375rem;
+            margin-top: 1rem;
+        }
+        .custom-dropdown {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .custom-dropdown .dropdown-menu {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+        }
+        .custom-dropdown .dropdown-item {
+            color: white;
+        }
+        .custom-dropdown .dropdown-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .dropdown-animated .dropdown-menu {
+            animation: slideDown 0.3s ease;
+        }
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Dropdowns en Bootstrap</h1>
+        <p>Menús desplegables versátiles y personalizables</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Dropdowns básicos -->
+    <section class="content-section">
+        <h2> Dropdowns Básicos</h2>
+        <p>Menús desplegables simples con diferentes estilos y variantes.</p>
+
+        <div class="dropdown-demo">
+            <div class="demo-section text-center">
+                <h5>Dropdown básico</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú desplegable
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Acción</a></li>
+                        <li><a class="dropdown-item" href="#">Otra acción</a></li>
+                        <li><a class="dropdown-item" href="#">Algo más aquí</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Enlace separado</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Dropdown con diferentes estilos de botón</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Primario
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-success dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Éxito
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Advertencia
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">Dropdown outline</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Outline Primario
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-outline-danger dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Outline Peligro
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">Dropdown con diferentes tamaños</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-secondary btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropdown pequeño
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción pequeña</a></li>
+                            <li><a class="dropdown-item" href="#">Otra opción</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropdown normal
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción normal</a></li>
+                            <li><a class="dropdown-item" href="#">Otra opción</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-secondary btn-lg dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropdown grande
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción grande</a></li>
+                            <li><a class="dropdown-item" href="#">Otra opción</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Dropdown básico --&gt;<br>
+            &lt;div class="dropdown"&gt;<br>
+            &nbsp;&nbsp;&lt;button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Menú desplegable<br>
+            &nbsp;&nbsp;&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;ul class="dropdown-menu"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Acción&lt;/a&gt;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;hr class="dropdown-divider"&gt;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Enlace separado&lt;/a&gt;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;/ul&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Dropdown con diferentes estilos --&gt;<br>
+            &lt;button class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown"&gt;Primario&lt;/button&gt;<br>
+            &lt;button class="btn btn-outline-danger dropdown-toggle" data-bs-toggle="dropdown"&gt;Outline&lt;/button&gt;<br><br>
+            
+            &lt;!-- Dropdown con tamaños --&gt;<br>
+            &lt;button class="btn btn-secondary btn-sm dropdown-toggle"&gt;Pequeño&lt;/button&gt;<br>
+            &lt;button class="btn btn-secondary btn-lg dropdown-toggle"&gt;Grande&lt;/button&gt;
+        </div>
+    </section>
+
+    <!-- Direcciones de dropdown -->
+    <section class="content-section">
+        <h2> Direcciones de Dropdown</h2>
+        <p>Controla la dirección en la que se abre el menú desplegable.</p>
+
+        <div class="dropdown-demo">
+            <div class="demo-section text-center">
+                <h5>Direcciones básicas</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropdown (default)
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropstart">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropstart
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropend">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropend
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropup">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropup
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">Direcciones con centrado</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown-center">
+                        <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropdown Centrado
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción centrada 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción centrada 2</a></li>
+                            <li><a class="dropdown-item" href="#">Opción centrada 3</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropup-center">
+                        <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Dropup Centrado
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción centrada 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción centrada 2</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">Direcciones en navbar</h5>
+                <nav class="navbar navbar-expand-lg navbar-light bg-light rounded dropdown-example">
+                    <div class="container-fluid">
+                        <div class="navbar-nav">
+                            <div class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    Menú normal
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                                    <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="nav-item dropstart">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    Menú izquierdo
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                                    <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="nav-item dropup">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    Menú arriba
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                                    <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+
+                <h5 class="mt-4">Direcciones responsivas</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static">
+                        Responsive (pruébalo en móvil)
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-lg-end">
+                        <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 3</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Direcciones básicas --&gt;<br>
+            &lt;div class="dropdown"&gt;...&lt;/div&gt; &lt;!-- Abajo --&gt;<br>
+            &lt;div class="dropstart"&gt;...&lt;/div&gt; &lt;!-- Izquierda --&gt;<br>
+            &lt;div class="dropend"&gt;...&lt;/div&gt; &lt;!-- Derecha --&gt;<br>
+            &lt;div class="dropup"&gt;...&lt;/div&gt; &lt;!-- Arriba --&gt;<br><br>
+            
+            &lt;!-- Direcciones centradas --&gt;<br>
+            &lt;div class="dropdown-center"&gt;...&lt;/div&gt;<br>
+            &lt;div class="dropup-center"&gt;...&lt;/div&gt;<br><br>
+            
+            &lt;!-- Dirección responsive --&gt;<br>
+            &lt;ul class="dropdown-menu dropdown-menu-lg-end"&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Opción&lt;/a&gt;&lt;/li&gt;<br>
+            &lt;/ul&gt;<br><br>
+            
+            &lt;!-- En navbar --&gt;<br>
+            &lt;div class="nav-item dropstart"&gt;<br>
+            &nbsp;&nbsp;&lt;a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Menú izquierdo<br>
+            &nbsp;&nbsp;&lt;/a&gt;<br>
+            &nbsp;&nbsp;&lt;ul class="dropdown-menu"&gt;...&lt;/ul&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Elementos de dropdown -->
+    <section class="content-section">
+        <h2> Elementos de Dropdown</h2>
+        <p>Diferentes tipos de contenido dentro de los menús desplegables.</p>
+
+        <div class="dropdown-demo">
+            <div class="demo-section text-center">
+                <h5>Encabezados y divisores</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú con encabezados
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><h6 class="dropdown-header">Grupo de opciones 1</h6></li>
+                        <li><a class="dropdown-item" href="#">Opción 1.1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 1.2</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><h6 class="dropdown-header">Grupo de opciones 2</h6></li>
+                        <li><a class="dropdown-item" href="#">Opción 2.1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 2.2</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Elementos desactivados</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú con elementos desactivados
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Opción activa</a></li>
+                        <li><a class="dropdown-item disabled" href="#">Opción desactivada</a></li>
+                        <li><a class="dropdown-item" href="#">Otra opción activa</a></li>
+                        <li><a class="dropdown-item disabled" href="#">Otra desactivada</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Elementos con texto</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú con texto
+                    </button>
+                    <ul class="dropdown-menu p-3" style="width: 300px;">
+                        <li><span class="dropdown-item-text">
+                            <small class="text-muted">Este es un texto informativo dentro del dropdown. Puede contener descripciones largas.</small>
+                        </span></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Acción principal</a></li>
+                        <li><a class="dropdown-item" href="#">Otra acción</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Elementos con formularios</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú con formulario
+                    </button>
+                    <ul class="dropdown-menu p-3" style="width: 250px;">
+                        <form>
+                            <div class="mb-3">
+                                <label for="dropdownEmail" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="dropdownEmail">
+                            </div>
+                            <div class="mb-3">
+                                <label for="dropdownPassword" class="form-label">Contraseña</label>
+                                <input type="password" class="form-control" id="dropdownPassword">
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="dropdownCheck">
+                                <label class="form-check-label" for="dropdownCheck">Recordarme</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-sm w-100">Iniciar sesión</button>
+                        </form>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Elementos con íconos</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-success dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú con íconos
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">
+                            <span style="margin-right: 10px;">📁</span> Guardar
+                        </a></li>
+                        <li><a class="dropdown-item" href="#">
+                            <span style="margin-right: 10px;">📤</span> Exportar
+                        </a></li>
+                        <li><a class="dropdown-item" href="#">
+                            <span style="margin-right: 10px;">🖨️</span> Imprimir
+                        </a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-danger" href="#">
+                            <span style="margin-right: 10px;">🗑️</span> Eliminar
+                        </a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Elementos con badges</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Menú con badges
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" href="#">
+                            Mensajes
+                            <span class="badge bg-primary rounded-pill">5</span>
+                        </a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" href="#">
+                            Notificaciones
+                            <span class="badge bg-success rounded-pill">12</span>
+                        </a></li>
+                        <li><a class="dropdown-item d-flex justify-content-between align-items-center" href="#">
+                            Tareas
+                            <span class="badge bg-warning rounded-pill">3</span>
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Encabezados y divisores --&gt;<br>
+            &lt;ul class="dropdown-menu"&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;&lt;h6 class="dropdown-header"&gt;Grupo 1&lt;/h6&gt;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Opción 1&lt;/a&gt;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;&lt;hr class="dropdown-divider"&gt;&lt;/li&gt;<br>
+            &lt;/ul&gt;<br><br>
+            
+            &lt;!-- Elementos desactivados --&gt;<br>
+            &lt;li&gt;&lt;a class="dropdown-item disabled" href="#"&gt;Opción desactivada&lt;/a&gt;&lt;/li&gt;<br><br>
+            
+            &lt;!-- Texto informativo --&gt;<br>
+            &lt;li&gt;&lt;span class="dropdown-item-text"&gt;Texto informativo&lt;/span&gt;&lt;/li&gt;<br><br>
+            
+            &lt;!-- Formularios --&gt;<br>
+            &lt;ul class="dropdown-menu p-3"&gt;<br>
+            &nbsp;&nbsp;&lt;form&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" placeholder="Campo"&gt;<br>
+            &nbsp;&nbsp;&lt;/form&gt;<br>
+            &lt;/ul&gt;<br><br>
+            
+            &lt;!-- Con badges --&gt;<br>
+            &lt;li&gt;&lt;a class="dropdown-item d-flex justify-content-between" href="#"&gt;<br>
+            &nbsp;&nbsp;Elemento<br>
+            &nbsp;&nbsp;&lt;span class="badge bg-primary"&gt;5&lt;/span&gt;<br>
+            &lt;/a&gt;&lt;/li&gt;
+        </div>
+    </section>
+
+    <!-- Dropdowns personalizados -->
+    <section class="content-section">
+        <h2> Dropdowns Personalizados</h2>
+        <p>Menús desplegables con estilos y comportamientos personalizados.</p>
+
+        <div class="dropdown-demo">
+            <div class="demo-section text-center">
+                <h5>Dropdown con colores personalizados</h5>
+                <div class="dropdown dropdown-example custom-dropdown">
+                    <button class="btn text-white dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Dropdown personalizado
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 3</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Dropdown con animaciones</h5>
+                <div class="dropdown dropdown-example dropdown-animated">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Dropdown animado
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Opción con animación</a></li>
+                        <li><a class="dropdown-item" href="#">Otra opción</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Dropdown con offset</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-offset="10,20">
+                        Dropdown con offset
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                    </ul>
+                </div>
+
+                <h5 class="mt-4">Dropdown auto-close</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="true">
+                            Auto-close true
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Se cierra al click</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="false">
+                            Auto-close false
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">No se cierra</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                            Auto-close outside
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Se cierra al click fuera</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">Dropdown con referencia</h5>
+                <div class="d-flex justify-content-center dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-reference="parent">
+                            Con referencia parent
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5 class="mt-4">Dropdown dark</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        Dropdown dark
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                        <li><a class="dropdown-item" href="#">Opción dark 1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción dark 2</a></li>
+                        <li><a class="dropdown-item" href="#">Opción dark 3</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Colores personalizados --&gt;<br>
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;.custom-dropdown .dropdown-menu {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;background: linear-gradient(135deg, #667eea, #764ba2);<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/style&gt;<br><br>
+            
+            &lt;!-- Animaciones --&gt;<br>
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;.dropdown-animated .dropdown-menu {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;animation: slideDown 0.3s ease;<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/style&gt;<br><br>
+            
+            &lt;!-- Offset --&gt;<br>
+            &lt;button data-bs-offset="10,20"&gt;Dropdown con offset&lt;/button&gt;<br><br>
+            
+            &lt;!-- Auto-close --&gt;<br>
+            &lt;button data-bs-auto-close="false"&gt;No se cierra automáticamente&lt;/button&gt;<br>
+            &lt;button data-bs-auto-close="outside"&gt;Se cierra al click fuera&lt;/button&gt;<br><br>
+            
+            &lt;!-- Dropdown dark --&gt;<br>
+            &lt;ul class="dropdown-menu dropdown-menu-dark"&gt;...&lt;/ul&gt;
+        </div>
+    </section>
+
+    <!-- Dropdowns con JavaScript -->
+    <section class="content-section">
+        <h2> Dropdowns con JavaScript</h2>
+        <p>Control avanzado de dropdowns mediante JavaScript.</p>
+
+        <div class="dropdown-demo">
+            <div class="demo-section text-center">
+                <h5>Dropdowns programáticos</h5>
+                <div class="btn-group dropdown-example">
+                    <button class="btn btn-primary" type="button" id="programmaticDropdown">
+                        Abrir con JavaScript
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                    </ul>
+                    
+                    <button class="btn btn-success" type="button" onclick="toggleDropdown()">
+                        Alternar dropdown
+                    </button>
+                </div>
+
+                <h5 class="mt-4">Eventos de dropdown</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown" id="eventDropdown">
+                        Dropdown con eventos
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                        <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                    </ul>
+                </div>
+                <div class="mt-2">
+                    <small class="text-muted" id="eventStatus">Esperando eventos...</small>
+                </div>
+
+                <h5 class="mt-4">Dropdowns dinámicos</h5>
+                <div class="dropdown dropdown-example">
+                    <button class="btn btn-info dropdown-toggle" type="button" data-bs-toggle="dropdown" id="dynamicDropdown">
+                        Dropdown dinámico
+                    </button>
+                    <ul class="dropdown-menu" id="dynamicMenu">
+                        <!-- Las opciones se generan con JavaScript -->
+                    </ul>
+                </div>
+                <div class="mt-2">
+                    <button class="btn btn-sm btn-outline-primary" onclick="addDropdownItem()">+ Agregar opción</button>
+                    <button class="btn btn-sm btn-outline-danger" onclick="clearDropdownItems()">Limpiar</button>
+                </div>
+
+                <h5 class="mt-4">Dropdown con métodos</h5>
+                <div class="btn-group dropdown-example">
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" id="methodDropdown">
+                            Dropdown con métodos
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                            <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                        </ul>
+                    </div>
+                    
+                    <button class="btn btn-outline-secondary" onclick="showDropdown()">Mostrar</button>
+                    <button class="btn btn-outline-secondary" onclick="hideDropdown()">Ocultar</button>
+                    <button class="btn btn-outline-secondary" onclick="toggleMethodDropdown()">Alternar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Control programático<br>
+            &nbsp;&nbsp;const dropdown = new bootstrap.Dropdown(document.getElementById('myDropdown'));<br>
+            &nbsp;&nbsp;dropdown.show();<br>
+            &nbsp;&nbsp;dropdown.hide();<br>
+            &nbsp;&nbsp;dropdown.toggle();<br><br>
+            
+            &nbsp;&nbsp;// Eventos<br>
+            &nbsp;&nbsp;document.getElementById('myDropdown').addEventListener('show.bs.dropdown', function() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;console.log('Dropdown mostrándose');<br>
+            &nbsp;&nbsp;});<br>
+            &nbsp;&nbsp;document.getElementById('myDropdown').addEventListener('shown.bs.dropdown', function() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;console.log('Dropdown mostrado');<br>
+            &nbsp;&nbsp;});<br><br>
+            
+            &nbsp;&nbsp;// Dropdown dinámico<br>
+            &nbsp;&nbsp;function addDropdownItem() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const menu = document.getElementById('dynamicMenu');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const item = document.createElement('li');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;item.innerHTML = `&lt;a class="dropdown-item" href="#"&gt;Opción ${menu.children.length + 1}&lt;/a&gt;`;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;menu.appendChild(item);<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Dropdowns con JavaScript
+  let programmaticDropdown = null;
+  let eventDropdown = null;
+  let methodDropdown = null;
+
+  document.addEventListener('DOMContentLoaded', function() {
+      // Inicializar dropdown programático
+      const programmaticButton = document.getElementById('programmaticDropdown');
+      const programmaticMenu = programmaticButton.nextElementSibling;
+      programmaticDropdown = new bootstrap.Dropdown(programmaticButton);
+      
+      programmaticButton.addEventListener('click', function() {
+          programmaticDropdown.show();
+      });
+
+      // Configurar eventos
+      const eventButton = document.getElementById('eventDropdown');
+      eventDropdown = new bootstrap.Dropdown(eventButton);
+      
+      eventButton.addEventListener('show.bs.dropdown', function() {
+          document.getElementById('eventStatus').textContent = '🟡 Dropdown mostrándose...';
+          document.getElementById('eventStatus').className = 'text-warning';
+      });
+      
+      eventButton.addEventListener('shown.bs.dropdown', function() {
+          document.getElementById('eventStatus').textContent = '🟢 Dropdown mostrado';
+          document.getElementById('eventStatus').className = 'text-success';
+      });
+      
+      eventButton.addEventListener('hide.bs.dropdown', function() {
+          document.getElementById('eventStatus').textContent = '🟠 Dropdown ocultándose...';
+          document.getElementById('eventStatus').className = 'text-warning';
+      });
+      
+      eventButton.addEventListener('hidden.bs.dropdown', function() {
+          document.getElementById('eventStatus').textContent = '🔵 Dropdown ocultado';
+          document.getElementById('eventStatus').className = 'text-info';
+      });
+
+      // Inicializar dropdown de métodos
+      const methodButton = document.getElementById('methodDropdown');
+      methodDropdown = new bootstrap.Dropdown(methodButton);
+
+      // Inicializar dropdown dinámico
+      initializeDynamicDropdown();
+  });
+
+  // Función para alternar dropdown
+  window.toggleDropdown = function() {
+      if (programmaticDropdown) {
+          programmaticDropdown.toggle();
+      }
+  };
+
+  // Funciones para dropdown dinámico
+  function initializeDynamicDropdown() {
+      const menu = document.getElementById('dynamicMenu');
+      // Agregar algunas opciones iniciales
+      for (let i = 1; i <= 3; i++) {
+          addDropdownItem();
+      }
+  }
+
+  window.addDropdownItem = function() {
+      const menu = document.getElementById('dynamicMenu');
+      const itemCount = menu.children.length + 1;
+      const li = document.createElement('li');
+      li.innerHTML = `<a class="dropdown-item" href="#">Opción dinámica ${itemCount}</a>`;
+      menu.appendChild(li);
+  };
+
+  window.clearDropdownItems = function() {
+      const menu = document.getElementById('dynamicMenu');
+      menu.innerHTML = '';
+  };
+
+  // Funciones para dropdown con métodos
+  window.showDropdown = function() {
+      if (methodDropdown) {
+          methodDropdown.show();
+      }
+  };
+
+  window.hideDropdown = function() {
+      if (methodDropdown) {
+          methodDropdown.hide();
+      }
+  };
+
+  window.toggleMethodDropdown = function() {
+      if (methodDropdown) {
+          methodDropdown.toggle();
+      }
+  };
+
+  // Efectos adicionales para dropdowns
+  document.querySelectorAll('.dropdown-menu').forEach(menu => {
+      menu.addEventListener('click', function(e) {
+          if (e.target.classList.contains('dropdown-item')) {
+              console.log('Opción seleccionada:', e.target.textContent);
+              
+              // Efecto visual al seleccionar
+              e.target.style.backgroundColor = '#e9ecef';
+              setTimeout(() => {
+                  e.target.style.backgroundColor = '';
+              }, 200);
+          }
+      });
+  });
+</script>
+
+</body>
+</html>

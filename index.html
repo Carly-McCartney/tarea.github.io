@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende Bootstrap con CARLA</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+       
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Aprende Bootstrap!</h1>
+        <p>Construye páginas modernas y responsivas con Bootstrap 5</p>
+        <a href="#bienvenida" class="btn btn-gradient mt-3">
+             Explorar
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            Carla Mamani
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Sección de bienvenida -->
+<section id="bienvenida" class="container">
+    <div class="welcome-section">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h2>¡Bienvenid@ a mis apuntes de Bootstrap!</h2>
+                <p class="lead">
+                    Bootstrap es un framework que facilita la creación de páginas web modernas y responsivas.
+                    Con mis apuntes aprenderás a usar containers, grids, botones, cards, formularios y muchos componentes más
+                    para construir tus propios proyectos web de forma rápida y sencilla.
+                </p>
+            </div>
+            <div class="col-md-4 text-center">
+                <br><br>
+                <img src="img/Robot1.gif" 
+         class="img-fluid rounded shadow-sm mb-4" 
+         style="max-width:200px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TABLA DINÁMICA MEJORADA -->
+<div class="container my-5">
+    <div class="table-card">
+        <div class="card-header">
+            <h3 class="m-0">RENDIMIENTO DE ESTUDIANTES</h3>
+        </div>
+
+        <div class="table-responsive">
+            <div class="card-body">
+                <table class="table table-hover align-middle text-center">
+                    <thead>
+                        <tr>
+                            <th width="50">NRO</th>
+                            <th>ESTUDIANTE</th>
+                            <th width="530">CALIFICACIÓN</th>
+                            <th width="120">INFORMACIÓN</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- FILA 1 -->
+                        <tr>
+                            <td>1</td>
+                            <td class="text-start">
+                                <div class="d-flex align-items-center">
+                                    <div class=" bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 80px; height: 80px;">
+                                        <img src="img/Avatar_Chica.gif"
+                                     width="110" height="110"
+                                     class="img-thumbnail rounded-circle me-2 has-tooltip"
+                                     data-bs-target="#modal1" data-bs-toggle="modal"
+                                     title="Haz clic para ver el comentario de Rachel ">
+                                    </div>
+                                    <div>
+                                        <strong>
+                                            
+                                            Rachel Rosster James</strong>
+                                        <div class="text-muted small">Estudiante destacada</div>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated"
+                                         style="width:100%" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                                         aria-valuemax="100">
+                                        100 puntos
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td><button class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#modal1">   Ver   </button></td>
+                        </tr>
+
+                        <!-- FILA 2 -->
+                        <tr>
+                            <td>2</td>
+                            <td class="text-start">
+                                <div class="d-flex align-items-center">
+                                    <div class=" bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 80px; height: 80px;">
+                                        <img src="img/Avatar_Chico.gif"
+                                     width="110" height="110"
+                                     class="img-thumbnail rounded-circle me-2 has-tooltip"
+                                     data-bs-target="#modal2" data-bs-toggle="modal"
+                                     title="Haz clic para ver el comentario de Paul ">
+                                    </div>
+                                    <div>
+                                        <strong>Paul McPherson Mohin</strong>
+                                        <div class="text-muted small">Buen desempeño</div>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="progress">
+                                    <div class="progress-bar bg-primary progress-bar-striped progress-bar-animated"
+                                         style="width:90%" role="progressbar" aria-valuenow="90" aria-valuemin="0"
+                                         aria-valuemax="100">
+                                        90 puntos
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td><button class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#modal2"> Ver</button></td>
+                        </tr>
+
+                        <!-- FILA 3 -->
+                        <tr>
+                            <td>3</td>
+                            <td class="text-start">
+                                <div class="d-flex align-items-center">
+                                    <div class=" bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 80px; height: 80px;">
+                                        <img src="img/Avatar_Chico2.gif"
+                                    width="110" height="110"
+                                     class="img-thumbnail rounded-circle me-2 has-tooltip"
+                                     data-bs-target="#modal3" data-bs-toggle="modal"
+                                     title="Haz clic para ver el comentario de George ">
+                                    </div>
+                                    <div>
+                                        <strong>George Miller Samuel</strong>
+                                        <div class="text-muted small">Progresando</div>
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td>
+                                <div class="progress">
+                                    <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated"
+                                         style="width:87%" role="progressbar" aria-valuenow="87" aria-valuemin="0"
+                                         aria-valuemax="100">
+                                        87 puntos
+                                    </div>
+                                </div>
+                            </td>
+
+                            <td><button class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#modal3"> Ver</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODALES (comentarios) -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-rosado">
+      <div class="modal-header">
+        <h5 class="modal-title">👩‍🎓 Rachel Rosster James</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        "Gracias a esta página aprendí Bootstrap en pocas semanas. ¡Super recomendado!"
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-rosado">
+      <div class="modal-header">
+        <h5 class="modal-title">👨‍🎓 Paul McPherson Mohin</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        "Las explicaciones son claras y las cards y tablas funcionan a la perfección."
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal3" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-rosado">
+      <div class="modal-header">
+        <h5 class="modal-title">👨‍🎓 George Miller Samuel</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        "Me gustó el estilo futurista y aprender haciendo. ¡Muy motivador!"
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIOS -->
+<div class="container my-5">
+    <h2 class="text-center mb-4">💬 Lo que dicen nuestros estudiantes</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <img src="img/Avatar_Chica.gif" alt="Estudiante 1" style="height: 180px ; width: 180px;">
+                <h5>Elena Paz</h5>
+                <p>"Gracias a esta página aprendí Bootstrap en pocas semanas. ¡Super recomendado!"</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <img src="img/Avatar_Chica2.gif" alt="Estudiante 3" style="height: 180px ; width: 180px;">
+                <h5>Georgina Llanos</h5>
+                <p>"Las explicaciones son claras y las cards y tablas funcionan a la perfección."</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <img src="img/Avatar_Chico.gif" alt="Estudiante 2" style="height: 180px ; width: 180px;">
+                <h5>Felipe Sandoval</h5>
+                <p>"Me encantó el estilo futurista y aprender haciendo. ¡Muy motivador!"</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+            <p>&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+</script>
+
+</body>
+</html>

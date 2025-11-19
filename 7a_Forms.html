@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .form-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .form-example {
+            margin: 0.5rem;
+            padding: 0.5rem 1rem;
+        }
+        .demo-section {
+            padding: 2rem;
+            margin: 1rem 0;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.375rem;
+        }
+        .custom-form {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 0.5rem;
+        }
+        .form-preview {
+            border: 2px solid #e9ecef;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Formularios en Bootstrap</h1>
+        <p>Componentes de formulario elegantes y funcionales</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Formulario básico -->
+    <section class="content-section">
+        <h2> Formulario Básico</h2>
+        <p>Estructura fundamental de un formulario con diferentes tipos de campos.</p>
+
+        <div class="form-demo">
+            <div class="demo-section">
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="apellido" class="form-label">Apellido</label>
+                        <input type="text" class="form-control" id="apellido" placeholder="Ingresa tu apellido">
+                    </div>
+                    <div class="col-12">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com">
+                    </div>
+                    <div class="col-12">
+                        <label for="direccion" class="form-label">Dirección</label>
+                        <input type="text" class="form-control" id="direccion" placeholder="Calle, número, ciudad">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="ciudad" class="form-label">Ciudad</label>
+                        <input type="text" class="form-control" id="ciudad">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="estado" class="form-label">Estado</label>
+                        <select id="estado" class="form-select">
+                            <option selected>Selecciona...</option>
+                            <option>Lima</option>
+                            <option>Arequipa</option>
+                            <option>Cusco</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <label for="zip" class="form-label">Zip</label>
+                        <input type="text" class="form-control" id="zip">
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="terminos">
+                            <label class="form-check-label" for="terminos">
+                                Acepto los términos y condiciones
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Enviar formulario</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;form class="row g-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-md-6"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;label for="nombre" class="form-label"&gt;Nombre&lt;/label&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" id="nombre"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-md-6"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;label for="apellido" class="form-label"&gt;Apellido&lt;/label&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" id="apellido"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-12"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;label for="email" class="form-label"&gt;Email&lt;/label&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="email" class="form-control" id="email"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-12"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button type="submit" class="btn btn-primary"&gt;Enviar&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/form&gt;
+        </div>
+    </section>
+
+    <!-- Tipos de campos -->
+    <section class="content-section">
+        <h2> Diferentes Tipos de Campos</h2>
+        <p>Explorando la variedad de inputs disponibles en Bootstrap.</p>
+
+        <div class="form-demo">
+            <div class="demo-section">
+                <form>
+                    <!-- Campos de texto -->
+                    <div class="mb-3">
+                        <label for="textInput" class="form-label">Campo de texto</label>
+                        <input type="text" class="form-control" id="textInput" placeholder="Texto simple">
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="emailInput" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="emailInput" placeholder="usuario@ejemplo.com">
+                    </div>
+
+                    <!-- Contraseña -->
+                    <div class="mb-3">
+                        <label for="passwordInput" class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" id="passwordInput" placeholder="Mínimo 8 caracteres">
+                    </div>
+
+                    <!-- Número -->
+                    <div class="mb-3">
+                        <label for="numberInput" class="form-label">Número</label>
+                        <input type="number" class="form-control" id="numberInput" placeholder="Solo números">
+                    </div>
+
+                    <!-- Fecha -->
+                    <div class="mb-3">
+                        <label for="dateInput" class="form-label">Fecha</label>
+                        <input type="date" class="form-control" id="dateInput">
+                    </div>
+
+                    <!-- Hora -->
+                    <div class="mb-3">
+                        <label for="timeInput" class="form-label">Hora</label>
+                        <input type="time" class="form-control" id="timeInput">
+                    </div>
+
+                    <!-- Color -->
+                    <div class="mb-3">
+                        <label for="colorInput" class="form-label">Color favorito</label>
+                        <input type="color" class="form-control form-control-color" id="colorInput" value="#563d7c" title="Elige tu color">
+                    </div>
+
+                    <!-- Rango -->
+                    <div class="mb-3">
+                        <label for="rangeInput" class="form-label">Rango: <span id="rangeValue">5</span></label>
+                        <input type="range" class="form-range" id="rangeInput" min="0" max="10" value="5">
+                    </div>
+
+                    <!-- Archivo -->
+                    <div class="mb-3">
+                        <label for="fileInput" class="form-label">Subir archivo</label>
+                        <input class="form-control" type="file" id="fileInput">
+                    </div>
+
+                    <!-- Textarea -->
+                    <div class="mb-3">
+                        <label for="textareaInput" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="textareaInput" rows="3" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Diferentes tipos de input --&gt;<br>
+            &lt;input type="text" class="form-control" placeholder="Texto"&gt;<br>
+            &lt;input type="email" class="form-control" placeholder="Email"&gt;<br>
+            &lt;input type="password" class="form-control" placeholder="Contraseña"&gt;<br>
+            &lt;input type="number" class="form-control" placeholder="Número"&gt;<br>
+            &lt;input type="date" class="form-control"&gt;<br>
+            &lt;input type="time" class="form-control"&gt;<br>
+            &lt;input type="color" class="form-control form-control-color"&gt;<br>
+            &lt;input type="range" class="form-range"&gt;<br>
+            &lt;input type="file" class="form-control"&gt;<br>
+            &lt;textarea class="form-control" rows="3"&gt;&lt;/textarea&gt;
+        </div>
+    </section>
+
+    <!-- Selects y Checks -->
+    <section class="content-section">
+        <h2> Selects, Checkboxes y Radios</h2>
+        <p>Elementos de selección múltiple y única.</p>
+
+        <div class="form-demo">
+            <div class="demo-section">
+                <form>
+                    <!-- Select básico -->
+                    <div class="mb-3">
+                        <label for="selectBasico" class="form-label">Selección simple</label>
+                        <select class="form-select" id="selectBasico">
+                            <option selected>Selecciona una opción...</option>
+                            <option value="1">Opción 1</option>
+                            <option value="2">Opción 2</option>
+                            <option value="3">Opción 3</option>
+                        </select>
+                    </div>
+
+                    <!-- Select múltiple -->
+                    <div class="mb-3">
+                        <label for="selectMultiple" class="form-label">Selección múltiple</label>
+                        <select multiple class="form-select" id="selectMultiple">
+                            <option selected>Opción 1</option>
+                            <option>Opción 2</option>
+                            <option>Opción 3</option>
+                            <option>Opción 4</option>
+                            <option>Opción 5</option>
+                        </select>
+                        <div class="form-text">Mantén presionada la tecla Ctrl para seleccionar múltiples opciones</div>
+                    </div>
+
+                    <!-- Checkboxes -->
+                    <div class="mb-3">
+                        <label class="form-label">Intereses (checkboxes)</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="check1">
+                            <label class="form-check-label" for="check1">
+                                Deportes
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="check2">
+                            <label class="form-check-label" for="check2">
+                                Música
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="check3">
+                            <label class="form-check-label" for="check3">
+                                Tecnología
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Radios -->
+                    <div class="mb-3">
+                        <label class="form-label">Método de contacto preferido (radios)</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="contacto" id="radio1">
+                            <label class="form-check-label" for="radio1">
+                                Email
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="contacto" id="radio2">
+                            <label class="form-check-label" for="radio2">
+                                Teléfono
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="contacto" id="radio3">
+                            <label class="form-check-label" for="radio3">
+                                Mensaje de texto
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Switch -->
+                    <div class="mb-3">
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="flexSwitch">
+                            <label class="form-check-label" for="flexSwitch">
+                                Notificaciones push
+                            </label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Select --&gt;<br>
+            &lt;select class="form-select"&gt;<br>
+            &nbsp;&nbsp;&lt;option selected&gt;Selecciona...&lt;/option&gt;<br>
+            &nbsp;&nbsp;&lt;option value="1"&gt;Opción 1&lt;/option&gt;<br>
+            &lt;/select&gt;<br><br>
+            
+            &lt;!-- Checkbox --&gt;<br>
+            &lt;div class="form-check"&gt;<br>
+            &nbsp;&nbsp;&lt;input class="form-check-input" type="checkbox" id="check1"&gt;<br>
+            &nbsp;&nbsp;&lt;label class="form-check-label" for="check1"&gt;Opción&lt;/label&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Radio --&gt;<br>
+            &lt;div class="form-check"&gt;<br>
+            &nbsp;&nbsp;&lt;input class="form-check-input" type="radio" name="radioGroup" id="radio1"&gt;<br>
+            &nbsp;&nbsp;&lt;label class="form-check-label" for="radio1"&gt;Opción 1&lt;/label&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Switch --&gt;<br>
+            &lt;div class="form-check form-switch"&gt;<br>
+            &nbsp;&nbsp;&lt;input class="form-check-input" type="checkbox" role="switch"&gt;<br>
+            &nbsp;&nbsp;&lt;label class="form-check-label"&gt;Switch&lt;/label&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Validación de formularios -->
+    <section class="content-section">
+        <h2> Validación de Formularios</h2>
+        <p>Validación en tiempo real con estilos de Bootstrap.</p>
+
+        <div class="form-demo">
+            <div class="demo-section">
+                <form class="row g-3 needs-validation" novalidate>
+                    <div class="col-md-6">
+                        <label for="validationNombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="validationNombre" required>
+                        <div class="valid-feedback">
+                            ¡Se ve bien!
+                        </div>
+                        <div class="invalid-feedback">
+                            Por favor ingresa tu nombre.
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="validationApellido" class="form-label">Apellido</label>
+                        <input type="text" class="form-control" id="validationApellido" required>
+                        <div class="valid-feedback">
+                            ¡Se ve bien!
+                        </div>
+                        <div class="invalid-feedback">
+                            Por favor ingresa tu apellido.
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <label for="validationEmail" class="form-label">Email</label>
+                        <div class="input-group has-validation">
+                            <span class="input-group-text">@</span>
+                            <input type="email" class="form-control" id="validationEmail" required>
+                            <div class="invalid-feedback">
+                                Por favor ingresa un email válido.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="validationEdad" class="form-label">Edad</label>
+                        <input type="number" class="form-control" id="validationEdad" min="18" max="100" required>
+                        <div class="invalid-feedback">
+                            Debes tener entre 18 y 100 años.
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="validationTerminos" required>
+                            <label class="form-check-label" for="validationTerminos">
+                                Acepto los términos y condiciones
+                            </label>
+                            <div class="invalid-feedback">
+                                Debes aceptar los términos y condiciones.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button class="btn btn-primary" type="submit">Enviar formulario</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;form class="needs-validation" novalidate&gt;<br>
+            &nbsp;&nbsp;&lt;div class="mb-3"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;label for="validationInput" class="form-label"&gt;Campo requerido&lt;/label&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" id="validationInput" required&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="valid-feedback"&gt;¡Correcto!&lt;/div&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="invalid-feedback"&gt;Este campo es obligatorio.&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;button class="btn btn-primary" type="submit"&gt;Enviar&lt;/button&gt;<br>
+            &lt;/form&gt;<br><br>
+            
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Ejemplo de validación con JavaScript<br>
+            &nbsp;&nbsp;const forms = document.querySelectorAll('.needs-validation');<br>
+            &nbsp;&nbsp;Array.from(forms).forEach(form => {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;form.addEventListener('submit', event => {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (!form.checkValidity()) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event.preventDefault();<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event.stopPropagation();<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;form.classList.add('was-validated');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;});<br>
+            &nbsp;&nbsp;});<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+    <!-- Formularios personalizados -->
+    <section class="content-section">
+        <h2> Formularios Personalizados</h2>
+        <p>Formularios con estilos y diseños únicos.</p>
+
+        <div class="form-demo">
+            <div class="demo-section">
+                <!-- Formulario con fondo personalizado -->
+                <div class="custom-form mb-4">
+                    <h4 class="text-center mb-4">Formulario de Contacto Premium</h4>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Nombre</label>
+                                <input type="text" class="form-control" placeholder="Tu nombre">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="tu@email.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Mensaje</label>
+                                <textarea class="form-control" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-light">Enviar Mensaje</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Formulario en línea -->
+                <div class="mb-4">
+                    <h5>Búsqueda en línea</h5>
+                    <form class="row row-cols-lg-auto g-3 align-items-center">
+                        <div class="col-12">
+                            <label class="visually-hidden" for="inlineFormInput">Usuario</label>
+                            <input type="text" class="form-control" id="inlineFormInput" placeholder="Jane Doe">
+                        </div>
+                        <div class="col-12">
+                            <label class="visually-hidden" for="inlineFormSelectPref">Preferencia</label>
+                            <select class="form-select" id="inlineFormSelectPref">
+                                <option selected>Elige...</option>
+                                <option value="1">Uno</option>
+                                <option value="2">Dos</option>
+                                <option value="3">Tres</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="inlineFormCheck">
+                                <label class="form-check-label" for="inlineFormCheck">
+                                    Recordarme
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Formulario con grupos de input -->
+                <div>
+                    <h5>Grupos de input</h5>
+                    <form>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">@</span>
+                            <input type="text" class="form-control" placeholder="Usuario">
+                        </div>
+
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder="Recipient's username">
+                            <span class="input-group-text">@ejemplo.com</span>
+                        </div>
+
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">$</span>
+                            <input type="text" class="form-control">
+                            <span class="input-group-text">.00</span>
+                        </div>
+
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">Con texto</span>
+                            <textarea class="form-control" rows="2"></textarea>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Formulario personalizado --&gt;<br>
+            &lt;div class="custom-form"&gt;<br>
+            &nbsp;&nbsp;&lt;form&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" placeholder="Campo personalizado"&gt;<br>
+            &nbsp;&nbsp;&lt;/form&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Formulario en línea --&gt;<br>
+            &lt;form class="row row-cols-lg-auto g-3 align-items-center"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-12"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" placeholder="Usuario"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-12"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button type="submit" class="btn btn-primary"&gt;Enviar&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/form&gt;<br><br>
+            
+            &lt;!-- Grupos de input --&gt;<br>
+            &lt;div class="input-group"&gt;<br>
+            &nbsp;&nbsp;&lt;span class="input-group-text"&gt;@&lt;/span&gt;<br>
+            &nbsp;&nbsp;&lt;input type="text" class="form-control" placeholder="Usuario"&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Formularios con JavaScript -->
+    <section class="content-section">
+        <h2> Formularios con JavaScript</h2>
+        <p>Interactividad y control avanzado de formularios.</p>
+
+        <div class="form-demo">
+            <div class="demo-section">
+                <!-- Formulario dinámico -->
+                <form id="dynamicForm">
+                    <div class="mb-3">
+                        <label for="dynamicField" class="form-label">Campo dinámico</label>
+                        <input type="text" class="form-control" id="dynamicField" placeholder="Escribe algo...">
+                        <div class="form-text" id="charCount">0 caracteres</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Opciones dinámicas</label>
+                        <div id="dynamicOptions">
+                            <!-- Las opciones se generan con JavaScript -->
+                        </div>
+                        <button type="button" class="btn btn-sm btn-outline-primary mt-2" onclick="addOption()">
+                            + Agregar opción
+                        </button>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="livePreview" class="form-label">Vista previa en tiempo real</label>
+                        <input type="text" class="form-control" id="livePreviewInput" placeholder="Escribe aquí...">
+                        <div class="form-preview mt-2">
+                            <strong>Vista previa:</strong> <span id="previewText">...</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-success">Enviar formulario dinámico</button>
+                    <button type="button" class="btn btn-outline-secondary" onclick="resetDynamicForm()">
+                        Reiniciar formulario
+                    </button>
+                </form>
+
+                <!-- Resultados del formulario -->
+                <div class="mt-4 p-3 border rounded" id="formResults" style="display: none;">
+                    <h6>Resultados del formulario:</h6>
+                    <pre id="resultsContent"></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Contador de caracteres<br>
+            &nbsp;&nbsp;document.getElementById('dynamicField').addEventListener('input', function() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;document.getElementById('charCount').textContent = <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.value.length + ' caracteres';<br>
+            &nbsp;&nbsp;});<br><br>
+            
+            &nbsp;&nbsp;// Vista previa en tiempo real<br>
+            &nbsp;&nbsp;document.getElementById('livePreviewInput').addEventListener('input', function() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;document.getElementById('previewText').textContent = this.value;<br>
+            &nbsp;&nbsp;});<br><br>
+            
+            &nbsp;&nbsp;// Agregar opción dinámica<br>
+            &nbsp;&nbsp;function addOption() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const container = document.getElementById('dynamicOptions');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const optionId = 'option_' + Date.now();<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const optionHTML = `<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="form-check" id="${optionId}"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input class="form-check-input" type="checkbox"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label class="form-check-label"&gt;Opción ${container.children.length + 1}&lt;/label&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button type="button" class="btn btn-sm btn-outline-danger ms-2" <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;onclick="document.getElementById('${optionId}').remove()"&gt;×&lt;/button&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;`;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;container.innerHTML += optionHTML;<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Validación de formularios
+  document.addEventListener('DOMContentLoaded', function() {
+      // Ejemplo de validación
+      const forms = document.querySelectorAll('.needs-validation');
+      Array.from(forms).forEach(form => {
+          form.addEventListener('submit', event => {
+              if (!form.checkValidity()) {
+                  event.preventDefault();
+                  event.stopPropagation();
+              }
+              form.classList.add('was-validated');
+          }, false);
+      });
+
+      // Contador de caracteres
+      const dynamicField = document.getElementById('dynamicField');
+      if (dynamicField) {
+          dynamicField.addEventListener('input', function() {
+              document.getElementById('charCount').textContent = 
+                  this.value.length + ' caracteres';
+          });
+      }
+
+      // Vista previa en tiempo real
+      const livePreviewInput = document.getElementById('livePreviewInput');
+      if (livePreviewInput) {
+          livePreviewInput.addEventListener('input', function() {
+              document.getElementById('previewText').textContent = this.value || '...';
+          });
+      }
+
+      // Manejo del formulario dinámico
+      const dynamicForm = document.getElementById('dynamicForm');
+      if (dynamicForm) {
+          dynamicForm.addEventListener('submit', function(event) {
+              event.preventDefault();
+              
+              const formData = {
+                  dynamicField: document.getElementById('dynamicField').value,
+                  livePreview: document.getElementById('livePreviewInput').value,
+                  options: Array.from(document.querySelectorAll('#dynamicOptions input'))
+                      .map((input, index) => ({
+                          checked: input.checked,
+                          label: input.parentElement.querySelector('label').textContent
+                      }))
+              };
+              
+              document.getElementById('resultsContent').textContent = 
+                  JSON.stringify(formData, null, 2);
+              document.getElementById('formResults').style.display = 'block';
+          });
+      }
+
+      // Inicializar algunas opciones
+      addOption();
+      addOption();
+  });
+
+  // Función para agregar opción dinámica
+  function addOption() {
+      const container = document.getElementById('dynamicOptions');
+      const optionId = 'option_' + Date.now();
+      const optionHTML = `
+          <div class="form-check" id="${optionId}">
+              <input class="form-check-input" type="checkbox">
+              <label class="form-check-label">Opción ${container.children.length + 1}</label>
+              <button type="button" class="btn btn-sm btn-outline-danger ms-2" 
+                      onclick="document.getElementById('${optionId}').remove()">×</button>
+          </div>`;
+      container.innerHTML += optionHTML;
+  }
+
+  // Función para reiniciar formulario dinámico
+  function resetDynamicForm() {
+      document.getElementById('dynamicForm').reset();
+      document.getElementById('charCount').textContent = '0 caracteres';
+      document.getElementById('previewText').textContent = '...';
+      document.getElementById('dynamicOptions').innerHTML = '';
+      document.getElementById('formResults').style.display = 'none';
+      addOption();
+      addOption();
+  }
+
+  // Control del rango
+  const rangeInput = document.getElementById('rangeInput');
+  if (rangeInput) {
+      rangeInput.addEventListener('input', function() {
+          document.getElementById('rangeValue').textContent = this.value;
+      });
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Containers - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Containers en Bootstrap</h1>
+        <p>Aprende a usar containers para crear layouts responsivos</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    <!-- Introducción -->
+    <section id="introduccion" class="content-section">
+        <h2> ¿Qué son los Containers?</h2>
+        <p>Los containers son el elemento de diseño más básico en Bootstrap y son necesarios para usar el sistema de grid. Sirven para contener, rellenar y centrar el contenido de tu sitio.</p>
+        
+        <div class="alert alert-primary" role="alert">
+            <strong> Tip:</strong> Los containers son fundamentales para crear layouts responsivos en Bootstrap.
+        </div>
+    </section>
+
+    <!-- Tipos de Containers -->
+    <section class="content-section">
+        <h2> Tipos de Containers</h2>
+        <p>Bootstrap 5 ofrece tres tipos diferentes de containers según tus necesidades:</p>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"> .container</h5>
+                        <p class="card-text">Container responsivo con max-width que cambia en cada breakpoint.</p>
+                        <div class="example-container">
+                            <div class="container">
+                                <div class="container-demo">.container</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"> .container-fluid</h5>
+                        <p class="card-text">Container que ocupa el 100% del ancho en todos los breakpoints.</p>
+                        <div class="example-container">
+                            <div class="container-fluid">
+                                <div class="container-demo">.container-fluid</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"> .container-{breakpoint}</h5>
+                        <p class="card-text">Container que es 100% ancho hasta el breakpoint especificado.</p>
+                        <div class="example-container">
+                            <div class="container-md">
+                                <div class="container-demo">.container-md</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplos prácticos -->
+    <section class="content-section">
+        <h2> Ejemplos Prácticos</h2>
+        
+        <h4 class="mt-4">1. Container Básico</h4>
+        <div class="code-block">
+            &lt;div class="container"&gt;<br>
+            &nbsp;&nbsp;&lt;!-- Tu contenido aquí --&gt;<br>
+            &lt;/div&gt;
+        </div>
+
+        <h4 class="mt-4">2. Container Fluid (Ancho completo)</h4>
+        <div class="code-block">
+            &lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&lt;!-- Tu contenido aquí --&gt;<br>
+            &lt;/div&gt;
+        </div>
+
+        <h4 class="mt-4">3. Container Responsivo por Breakpoint</h4>
+        <div class="code-block">
+            &lt;div class="container-sm"&gt;100% ancho hasta small breakpoint&lt;/div&gt;<br>
+            &lt;div class="container-md"&gt;100% ancho hasta medium breakpoint&lt;/div&gt;<br>
+            &lt;div class="container-lg"&gt;100% ancho hasta large breakpoint&lt;/div&gt;<br>
+            &lt;div class="container-xl"&gt;100% ancho hasta extra large breakpoint&lt;/div&gt;<br>
+            &lt;div class="container-xxl"&gt;100% ancho hasta extra extra large breakpoint&lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Demostración en vivo -->
+    <section class="content-section">
+        <h2> Demostración en Vivo</h2>
+        <p>Cambia el tamaño de tu ventana para ver cómo se comportan los diferentes tipos de containers:</p>
+
+        <h5 class="mt-4"> Container Normal (.container)</h5>
+        <div class="container border border-primary rounded p-3 mb-4">
+            <p class="mb-0">Este container tiene un ancho máximo que cambia en cada breakpoint. ¡Prueba redimensionando la ventana!</p>
+        </div>
+
+        <h5 class="mt-4"> Container Fluid (.container-fluid)</h5>
+        <div class="container-fluid border border-success rounded p-3 mb-4">
+            <p class="mb-0">Este container siempre ocupa el 100% del ancho disponible, sin importar el tamaño de la pantalla.</p>
+        </div>
+
+        <h5 class="mt-4"> Container Responsivo (.container-lg)</h5>
+        <div class="container-lg border border-warning rounded p-3">
+            <p class="mb-0">Este container será 100% ancho hasta que la pantalla alcance el breakpoint large (992px), luego se comportará como un container normal.</p>
+        </div>
+    </section>
+
+    <!-- Tabla de breakpoints -->
+    <section class="content-section">
+        <h2> Breakpoints de Bootstrap</h2>
+        <p>Los containers cambian su comportamiento según estos breakpoints:</p>
+        
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Breakpoint</th>
+                        <th>Clase</th>
+                        <th>Dimensiones</th>
+                        <th>Comportamiento</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>X-Small</td>
+                        <td><code>.container</code></td>
+                        <td>&lt;576px</td>
+                        <td>100% width</td>
+                    </tr>
+                    <tr>
+                        <td>Small</td>
+                        <td><code>.container-sm</code></td>
+                        <td>≥576px</td>
+                        <td>540px max-width</td>
+                    </tr>
+                    <tr>
+                        <td>Medium</td>
+                        <td><code>.container-md</code></td>
+                        <td>≥768px</td>
+                        <td>720px max-width</td>
+                    </tr>
+                    <tr>
+                        <td>Large</td>
+                        <td><code>.container-lg</code></td>
+                        <td>≥992px</td>
+                        <td>960px max-width</td>
+                    </tr>
+                    <tr>
+                        <td>X-Large</td>
+                        <td><code>.container-xl</code></td>
+                        <td>≥1200px</td>
+                        <td>1140px max-width</td>
+                    </tr>
+                    <tr>
+                        <td>XX-Large</td>
+                        <td><code>.container-xxl</code></td>
+                        <td>≥1400px</td>
+                        <td>1320px max-width</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Ejercicio práctico -->
+    <section class="content-section">
+        <h2> Ejercicio Práctico</h2>
+        <p>Crea una estructura básica usando containers:</p>
+        
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"> Desafío: Crea un layout básico</h5>
+            </div>
+            <div class="card-body">
+                <p>Usa los conocimientos aprendidos para crear:</p>
+                <ul>
+                    <li>Un header con container-fluid</li>
+                    <li>Una sección principal con container</li>
+                    <li>Un footer con container-lg</li>
+                </ul>
+                
+                <div class="code-block">
+                    <span class="text-success">&lt;!-- Header --&gt;</span><br>
+                    &lt;header class="bg-dark text-white py-3"&gt;<br>
+                    &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Mi Sitio Web&lt;/h1&gt;<br>
+                    &nbsp;&nbsp;&lt;/div&gt;<br>
+                    &lt;/header&gt;<br><br>
+                    
+                    <span class="text-success">&lt;!-- Contenido Principal --&gt;</span><br>
+                    &lt;main&gt;<br>
+                    &nbsp;&nbsp;&lt;div class="container my-5"&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Bienvenido&lt;/h2&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Contenido principal aquí...&lt;/p&gt;<br>
+                    &nbsp;&nbsp;&lt;/div&gt;<br>
+                    &lt;/main&gt;<br><br>
+                    
+                    <span class="text-success">&lt;!-- Footer --&gt;</span><br>
+                    &lt;footer class="bg-light py-4"&gt;<br>
+                    &nbsp;&nbsp;&lt;div class="container-lg"&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;p class="text-center mb-0"&gt;© 2023 Mi Sitio&lt;/p&gt;<br>
+                    &nbsp;&nbsp;&lt;/div&gt;<br>
+                    &lt;/footer&gt;
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+            <p>&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+</script>
+
+</body>
+</html>

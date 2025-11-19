@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .navbar-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border: 1px solid #dee2e6;
+        }
+        .demo-navbar {
+            margin: 0 -1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Navbar en Bootstrap</h1>
+        <p>Barras de navegación responsivas</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Navbar básica -->
+    <section class="content-section">
+        <h2> Navbar Básica</h2>
+        <p>Barra de navegación simple con <code>.navbar</code>.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Mi Sitio</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarBasic">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarBasic">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Características</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Precios</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar navbar-expand-lg navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Mi Sitio&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarBasic"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/button&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="collapse navbar-collapse" id="navbarBasic"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul class="navbar-nav me-auto"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li class="nav-item"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="nav-link active" href="#"&gt;Inicio&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar con color -->
+    <section class="content-section">
+        <h2> Navbar con Color</h2>
+        <p>Barras de navegación con diferentes esquemas de color.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar Primary</a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Enlace</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar navbar-dark bg-primary"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Navbar Primary&lt;/a&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar con formulario -->
+    <section class="content-section">
+        <h2> Navbar con Formulario</h2>
+        <p>Barra de navegación que incluye un formulario de búsqueda.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Mi Sitio</a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Enlace</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex">
+                            <input class="form-control me-2" type="search" placeholder="Buscar">
+                            <button class="btn btn-outline-success" type="submit">Buscar</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Mi Sitio&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;form class="d-flex"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input class="form-control me-2" type="search" placeholder="Buscar"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="btn btn-outline-success" type="submit"&gt;Buscar&lt;/button&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/form&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar con dropdown -->
+    <section class="content-section">
+        <h2> Navbar con Dropdown</h2>
+        <p>Barra de navegación que incluye menús desplegables.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar</a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    Dropdown
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Acción</a></li>
+                                    <li><a class="dropdown-item" href="#">Otra acción</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#">Algo más</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;ul class="navbar-nav"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li class="nav-item dropdown"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dropdown<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul class="dropdown-menu"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Acción&lt;/a&gt;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar con texto -->
+    <section class="content-section">
+        <h2> Navbar con Texto</h2>
+        <p>Barra de navegación que incluye texto.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Mi Sitio</a>
+                    <span class="navbar-text">
+                        Texto en la navbar
+                    </span>
+                </div>
+            </nav>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Mi Sitio&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="navbar-text"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Texto en la navbar<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/span&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar fixed -->
+    <section class="content-section">
+        <h2> Navbar Fixed</h2>
+        <p>Barras de navegación fijas en la parte superior o inferior.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar Fixed Top</a>
+                </div>
+            </nav>
+            <p class="mt-3"><small>Simulación de navbar fixed. En la práctica usarías <code>.fixed-top</code> o <code>.fixed-bottom</code>.</small></p>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar fixed-top navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Fixed top&lt;/a&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;<br><br>
+            
+            &lt;nav class="navbar fixed-bottom navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Fixed bottom&lt;/a&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar sticky -->
+    <section class="content-section">
+        <h2> Navbar Sticky</h2>
+        <p>Barra de navegación que se vuelve fija al hacer scroll.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar Sticky</a>
+                </div>
+            </nav>
+            <p class="mt-3"><small>Simulación de navbar sticky. En la práctica usarías <code>.sticky-top</code>.</small></p>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar sticky-top navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Sticky top&lt;/a&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+    <!-- Navbar responsiva -->
+    <section class="content-section">
+        <h2> Navbar Responsiva</h2>
+        <p>Barra de navegación que se adapta a diferentes tamaños de pantalla.</p>
+
+        <div class="navbar-demo">
+            <nav class="navbar navbar-expand-sm navbar-light bg-light demo-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Responsive</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarResponsive">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Enlace</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Enlace</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;nav class="navbar navbar-expand-sm navbar-light bg-light"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="container-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="navbar-brand" href="#"&gt;Responsive&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/button&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="collapse navbar-collapse" id="navbarResponsive"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul class="navbar-nav"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li class="nav-item"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;a class="nav-link" href="#"&gt;Enlace&lt;/a&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/li&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/nav&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+</script>
+
+</body>
+</html>

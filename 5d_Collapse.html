@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapse - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .collapse-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .collapse-example {
+            margin: 0.5rem 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Collapse en Bootstrap</h1>
+        <p>Contenido expandible y colapsable</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Collapse básico -->
+    <section class="content-section">
+        <h2> Collapse Básico</h2>
+        <p>Contenido colapsable simple con <code>.collapse</code>.</p>
+
+        <div class="collapse-demo">
+            <p>
+                <a class="btn btn-primary collapse-example" data-bs-toggle="collapse" href="#collapseBasic" role="button">
+                    Mostrar/Ocultar contenido
+                </a>
+            </p>
+            <div class="collapse" id="collapseBasic">
+                <div class="card card-body">
+                    Este es el contenido colapsable. Puede ser mostrado u ocultado haciendo clic en el botón superior.
+                    Contiene información adicional que no siempre necesita estar visible.
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;a class="btn btn-primary" data-bs-toggle="collapse" href="#collapseBasic"&gt;<br>
+            &nbsp;&nbsp;Mostrar/Ocultar contenido<br>
+            &lt;/a&gt;<br>
+            &lt;div class="collapse" id="collapseBasic"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Contenido colapsable...<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Collapse con botón -->
+    <section class="content-section">
+        <h2> Collapse con Botón</h2>
+        <p>Usando un botón en lugar de un enlace para activar el collapse.</p>
+
+        <div class="collapse-demo">
+            <button class="btn btn-primary collapse-example" type="button" data-bs-toggle="collapse" data-bs-target="#collapseButton">
+                Mostrar/Ocultar con botón
+            </button>
+            <div class="collapse mt-2" id="collapseButton">
+                <div class="card card-body">
+                    Este contenido es activado por un botón en lugar de un enlace.
+                    La funcionalidad es la misma pero el elemento HTML es diferente.
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseButton"&gt;<br>
+            &nbsp;&nbsp;Mostrar/Ocultar con botón<br>
+            &lt;/button&gt;<br>
+            &lt;div class="collapse" id="collapseButton"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Contenido colapsable...<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Collapse múltiple -->
+    <section class="content-section">
+        <h2> Collapse Múltiple</h2>
+        <p>Múltiples elementos collapse que pueden controlarse individualmente.</p>
+
+        <div class="collapse-demo">
+            <p>
+                <a class="btn btn-primary collapse-example" data-bs-toggle="collapse" href="#multiCollapse1" role="button">
+                    Alternar primer elemento
+                </a>
+                <button class="btn btn-primary collapse-example" type="button" data-bs-toggle="collapse" data-bs-target="#multiCollapse2">
+                    Alternar segundo elemento
+                </button>
+                <button class="btn btn-primary collapse-example" type="button" data-bs-toggle="collapse" data-bs-target=".multi-collapse">
+                    Alternar ambos elementos
+                </button>
+            </p>
+            <div class="row">
+                <div class="col">
+                    <div class="collapse multi-collapse" id="multiCollapse1">
+                        <div class="card card-body">
+                            Primer elemento colapsable. Puede controlarse individualmente o junto con el segundo elemento.
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="collapse multi-collapse" id="multiCollapse2">
+                        <div class="card card-body">
+                            Segundo elemento colapsable. También puede controlarse individualmente o junto con el primero.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target=".multi-collapse"&gt;<br>
+            &nbsp;&nbsp;Alternar ambos elementos<br>
+            &lt;/button&gt;<br>
+            &lt;div class="collapse multi-collapse" id="multiCollapse1"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Primer elemento...<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;<br>
+            &lt;div class="collapse multi-collapse" id="multiCollapse2"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Segundo elemento...<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Acordeón -->
+    <section class="content-section">
+        <h2> Acordeón</h2>
+        <p>Grupo de elementos collapse que funcionan como un acordeón.</p>
+
+        <div class="collapse-demo">
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                            Elemento de acordeón #1
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>Este es el primer elemento del acordeón.</strong> Se muestra por defecto abierto hasta que se colapsa.
+                            Contiene contenido útil que puede expandirse o contraerse según sea necesario.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                            Elemento de acordeón #2
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>Este es el segundo elemento del acordeón.</strong> Está oculto por defecto y se muestra al hacer clic.
+                            Perfecto para organizar contenido extenso en secciones manejables.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                            Elemento de acordeón #3
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>Este es el tercer elemento del acordeón.</strong> También está oculto por defecto.
+                            Los acordeones son excelentes para FAQs, documentación y organización de contenido.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="accordion" id="accordionExample"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="accordion-item"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2 class="accordion-header"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseOne"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Elemento #1<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/button&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/h2&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div id="collapseOne" class="accordion-collapse collapse show"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="accordion-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contenido...<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Collapse horizontal -->
+    <section class="content-section">
+        <h2> Collapse Horizontal</h2>
+        <p>Collapse que se expande horizontalmente en lugar de verticalmente.</p>
+
+        <div class="collapse-demo">
+            <p>
+                <button class="btn btn-primary collapse-example" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHorizontal" style="margin-bottom: 1rem;">
+                    Alternar ancho
+                </button>
+            </p>
+            <div style="min-height: 120px;">
+                <div class="collapse collapse-horizontal" id="collapseHorizontal">
+                    <div class="card card-body" style="width: 300px;">
+                        Este es un collapse horizontal. Se expande en dirección horizontal en lugar de vertical.
+                        Útil para paneles laterales o contenido que necesita expandirse en ancho.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#collapseHorizontal"&gt;<br>
+            &nbsp;&nbsp;Alternar ancho<br>
+            &lt;/button&gt;<br>
+            &lt;div class="collapse collapse-horizontal" id="collapseHorizontal"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body" style="width: 300px;"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Contenido horizontal...<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Collapse con diferentes estados iniciales -->
+    <section class="content-section">
+        <h2> Collapse con Estados Iniciales</h2>
+        <p>Elementos collapse que inician en diferentes estados (abierto/cerrado).</p>
+
+        <div class="collapse-demo">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Inicia abierto</h5>
+                    <div class="collapse show" id="collapseOpen">
+                        <div class="card card-body">
+                            Este collapse inicia abierto porque tiene la clase <code>.show</code>.
+                            Perfecto para contenido que debe ser visible inmediatamente.
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h5>Inicia cerrado</h5>
+                    <button class="btn btn-secondary w-100 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseClosed">
+                        Mostrar contenido cerrado
+                    </button>
+                    <div class="collapse" id="collapseClosed">
+                        <div class="card card-body">
+                            Este collapse inicia cerrado porque no tiene la clase <code>.show</code>.
+                            Ideal para contenido opcional o detallado.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Inicia abierto --&gt;<br>
+            &lt;div class="collapse show" id="collapseOpen"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Contenido visible inicialmente<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Inicia cerrado --&gt;<br>
+            &lt;div class="collapse" id="collapseClosed"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="card card-body"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;Contenido oculto inicialmente<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Demo interactivo de collapse
+  document.addEventListener('DOMContentLoaded', function() {
+      const collapseElements = document.querySelectorAll('.collapse');
+      collapseElements.forEach(collapse => {
+          collapse.addEventListener('show.bs.collapse', function() {
+              console.log('Collapse mostrado:', this.id);
+          });
+          collapse.addEventListener('hide.bs.collapse', function() {
+              console.log('Collapse ocultado:', this.id);
+          });
+      });
+  });
+</script>
+
+</body>
+</html>

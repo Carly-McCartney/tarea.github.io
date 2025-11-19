@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carousel - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .carousel-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .carousel-item img {
+            height: 400px;
+            object-fit: cover;
+        }
+        .carousel-caption-custom {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 0.375rem;
+            padding: 1rem;
+        }
+        .demo-carousel {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Carousel en Bootstrap</h1>
+        <p>Carruseles de imágenes y contenido</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Carousel básico -->
+    <section class="content-section">
+        <h2> Carousel Básico</h2>
+        <p>Carrusel simple con controles e indicadores.</p>
+
+        <div class="carousel-demo">
+            <div id="carouselBasic" class="carousel slide demo-carousel" data-bs-ride="carousel">
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselBasic" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselBasic" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselBasic" data-bs-slide-to="2"></button>
+                </div>
+                
+                <!-- Slides -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div style="height: 400px; background: linear-gradient(45deg, #667eea, #764ba2); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Slide 1
+                        </div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Primer slide</h5>
+                            <p>Contenido del primer slide del carrusel.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: linear-gradient(45deg, #f093fb, #f5576c); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Slide 2
+                        </div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Segundo slide</h5>
+                            <p>Contenido del segundo slide del carrusel.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: linear-gradient(45deg, #4facfe, #00f2fe); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Slide 3
+                        </div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Tercer slide</h5>
+                            <p>Contenido del tercer slide del carrusel.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Controles -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselBasic" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselBasic" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div id="carouselBasic" class="carousel slide" data-bs-ride="carousel"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-indicators"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button data-bs-target="#carouselBasic" data-bs-slide-to="0" class="active"&gt;&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-inner"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="carousel-item active"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="..." class="d-block w-100"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="carousel-caption"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h5&gt;Título&lt;/h5&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;button class="carousel-control-prev" data-bs-target="#carouselBasic" data-bs-slide="prev"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="carousel-control-prev-icon"&gt;&lt;/span&gt;<br>
+            &nbsp;&nbsp;&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;button class="carousel-control-next" data-bs-target="#carouselBasic" data-bs-slide="next"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="carousel-control-next-icon"&gt;&lt;/span&gt;<br>
+            &nbsp;&nbsp;&lt;/button&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Carousel con imágenes -->
+    <section class="content-section">
+        <h2> Carousel con Imágenes</h2>
+        <p>Carrusel que muestra imágenes reales.</p>
+
+        <div class="carousel-demo">
+            <div id="carouselImages" class="carousel slide demo-carousel" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div style="height: 400px; background: #ff6b6b; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                             Imagen de Montañas
+                        </div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <h5>Paisajes naturales</h5>
+                            <p>Hermosos paisajes de montañas y naturaleza.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #4ecdc4; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                             Imagen de Océano
+                        </div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <h5>Playas y océanos</h5>
+                            <p>Impresionantes vistas del mar y costas.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #45b7d1; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                             Imagen de Ciudad
+                        </div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <h5>Ciudades modernas</h5>
+                            <p>Skyline de ciudades alrededor del mundo.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselImages" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselImages" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="carousel-inner"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-item active"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="montañas.jpg" class="d-block w-100" alt="Montañas"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="carousel-caption"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h5&gt;Paisajes naturales&lt;/h5&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Descripción...&lt;/p&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Carousel con intervalo -->
+    <section class="content-section">
+        <h2> Carousel con Intervalo</h2>
+        <p>Carrusel que cambia automáticamente cada cierto tiempo.</p>
+
+        <div class="carousel-demo">
+            <div id="carouselInterval" class="carousel slide demo-carousel" data-bs-ride="carousel" data-bs-interval="2000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div style="height: 400px; background: #ff9ff3; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Auto - 2 segundos
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #f368e0; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Auto - 2 segundos
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #ff9ff3; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Auto - 2 segundos
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-2 text-center">
+                <small class="text-muted">Este carrusel cambia automáticamente cada 2 segundos</small>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div id="carouselInterval" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-inner"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="carousel-item active"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contenido...<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Carousel sin controles -->
+    <section class="content-section">
+        <h2> Carousel sin Controles</h2>
+        <p>Carrusel simplificado sin controles visibles.</p>
+
+        <div class="carousel-demo">
+            <div id="carouselNoControls" class="carousel slide demo-carousel" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div style="height: 400px; background: #54a0ff; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Slide 1 - Sin controles
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #5f27cd; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Slide 2 - Sin controles
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #00d2d3; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Slide 3 - Sin controles
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-2 text-center">
+                <small class="text-muted">Este carrusel no tiene controles visibles</small>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div id="carouselNoControls" class="carousel slide" data-bs-ride="carousel"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-inner"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="carousel-item active"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contenido...<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;!-- Sin controles --&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Carousel con captions -->
+    <section class="content-section">
+        <h2> Carousel con Captions</h2>
+        <p>Carrusel con textos descriptivos en cada slide.</p>
+
+        <div class="carousel-demo">
+            <div id="carouselCaptions" class="carousel slide demo-carousel" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div style="height: 400px; background: linear-gradient(45deg, #ff6b6b, #ee5a24); display: flex; align-items: center; justify-content: center; color: white;"></div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <h3>Diseño Moderno</h3>
+                            <p>Crea interfaces atractivas y funcionales con Bootstrap.</p>
+                            <button class="btn btn-light btn-sm">Saber más</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: linear-gradient(45deg, #4834d4, #686de0); display: flex; align-items: center; justify-content: center; color: white;"></div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <h3>Totalmente Responsivo</h3>
+                            <p>Se adapta perfectamente a todos los dispositivos.</p>
+                            <button class="btn btn-light btn-sm">Ver ejemplos</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: linear-gradient(45deg, #00b894, #55efc4); display: flex; align-items: center; justify-content: center; color: white;"></div>
+                        <div class="carousel-caption carousel-caption-custom">
+                            <h3>Fácil de Usar</h3>
+                            <p>Componentes listos para usar con documentación clara.</p>
+                            <button class="btn btn-light btn-sm">Comenzar</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div class="carousel-item"&gt;<br>
+            &nbsp;&nbsp;&lt;img src="..." class="d-block w-100"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-caption"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;Título llamativo&lt;/h3&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Descripción detallada...&lt;/p&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="btn btn-light"&gt;Acción&lt;/button&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Carousel con animación -->
+    <section class="content-section">
+        <h2> Carousel con Animación</h2>
+        <p>Carrusel con diferentes transiciones entre slides.</p>
+
+        <div class="carousel-demo">
+            <div id="carouselAnimation" class="carousel slide carousel-fade demo-carousel" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div style="height: 400px; background: #fd79a8; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Animación Fade
+                        </div>
+                        <div class="carousel-caption">
+                            <h5>Transición suave</h5>
+                            <p>Efecto fade entre slides</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #e84393; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Animación Fade
+                        </div>
+                        <div class="carousel-caption">
+                            <h5>Transición suave</h5>
+                            <p>Efecto fade entre slides</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div style="height: 400px; background: #fd79a8; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                            Animación Fade
+                        </div>
+                        <div class="carousel-caption">
+                            <h5>Transición suave</h5>
+                            <p>Efecto fade entre slides</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselAnimation" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselAnimation" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+            <div class="mt-2 text-center">
+                <small class="text-muted">Este carrusel usa animación fade entre slides</small>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;div id="carouselAnimation" class="carousel slide carousel-fade" data-bs-ride="carousel"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="carousel-inner"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="carousel-item active"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contenido...<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Control manual de carruseles
+  document.addEventListener('DOMContentLoaded', function() {
+      const carousels = document.querySelectorAll('.carousel');
+      carousels.forEach(carousel => {
+          carousel.addEventListener('slide.bs.carousel', function(e) {
+              console.log('Slide cambiando a:', e.to);
+          });
+          carousel.addEventListener('slid.bs.carousel', function(e) {
+              console.log('Slide cambiado a:', e.to);
+          });
+      });
+  });
+</script>
+
+</body>
+</html>

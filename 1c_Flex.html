@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .flex-demo {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 0.375rem;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+        .flex-item {
+            background: #007bff;
+            color: white;
+            padding: 1rem;
+            margin: 0.25rem;
+            border-radius: 0.25rem;
+            text-align: center;
+        }
+        .flex-highlight {
+            background-color: #e9ecef;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Flexbox en Bootstrap</h1>
+        <p>Aprende a usar Flexbox para crear layouts flexibles</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR CORREGIDO -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    <!-- Introducción -->
+    <section id="introduccion" class="content-section">
+        <h2> ¿Qué es Flexbox?</h2>
+        <p>Flexbox es un modelo de layout unidimensional para diseñar layouts flexibles y eficientes. Bootstrap 5 está construido completamente con Flexbox.</p>
+        
+        <div class="alert alert-primary" role="alert">
+            <strong> Concepto clave:</strong> Flexbox permite alinear y distribuir elementos dentro de un contenedor, incluso cuando su tamaño es desconocido.
+        </div>
+    </section>
+
+    <!-- Conceptos básicos -->
+    <section class="content-section">
+        <h2> Conceptos Básicos de Flexbox</h2>
+        <p>Flexbox se compone de dos elementos principales:</p>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"> Contenedor Flex</h5>
+                        <p class="card-text">El elemento padre que define el contexto flex. Se crea con <code>display: flex</code> o <code>display: inline-flex</code>.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"> Items Flex</h5>
+                        <p class="card-text">Los elementos hijos directos del contenedor flex. Se pueden ajustar en tamaño, orden y alineación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dirección del flex -->
+    <section class="content-section">
+        <h2> Dirección del Flex</h2>
+        <p>Controla la dirección en que se colocan los elementos flexibles:</p>
+
+        <div class="flex-highlight">
+            <h5>flex-row (Horizontal - por defecto)</h5>
+            <div class="d-flex flex-row flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+
+            <h5 class="mt-4">flex-column (Vertical)</h5>
+            <div class="d-flex flex-column flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            <span class="text-success">&lt;!-- Direcciones flex --&gt;</span><br>
+            &lt;div class="d-flex flex-row"&gt;...&lt;/div&gt;<br>
+            &lt;div class="d-flex flex-column"&gt;...&lt;/div&gt;<br>
+            &lt;div class="d-flex flex-row-reverse"&gt;...&lt;/div&gt;<br>
+            &lt;div class="d-flex flex-column-reverse"&gt;...&lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Justify Content -->
+    <section class="content-section">
+        <h2> Alineación Horizontal (Justify Content)</h2>
+        <p>Controla la alineación de los elementos a lo largo del eje principal:</p>
+
+        <div class="flex-highlight">
+            <h5>justify-content-start (por defecto)</h5>
+            <div class="d-flex justify-content-start flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+
+            <h5 class="mt-3">justify-content-center</h5>
+            <div class="d-flex justify-content-center flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+
+            <h5 class="mt-3">justify-content-end</h5>
+            <div class="d-flex justify-content-end flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+
+            <h5 class="mt-3">justify-content-between</h5>
+            <div class="d-flex justify-content-between flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+
+            <h5 class="mt-3">justify-content-around</h5>
+            <div class="d-flex justify-content-around flex-demo">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Align Items -->
+    <section class="content-section">
+        <h2> Alineación Vertical (Align Items)</h2>
+        <p>Controla la alineación de los elementos a lo largo del eje cruzado:</p>
+
+        <div class="flex-highlight">
+            <h5>align-items-stretch (por defecto)</h5>
+            <div class="d-flex align-items-stretch flex-demo" style="height: 100px;">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+
+            <h5 class="mt-3">align-items-start</h5>
+            <div class="d-flex align-items-start flex-demo" style="height: 100px;">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+
+            <h5 class="mt-3">align-items-center</h5>
+            <div class="d-flex align-items-center flex-demo" style="height: 100px;">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+
+            <h5 class="mt-3">align-items-end</h5>
+            <div class="d-flex align-items-end flex-demo" style="height: 100px;">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flex wrap -->
+    <section class="content-section">
+        <h2> Flex Wrap</h2>
+        <p>Controla si los elementos deben envolverse o permanecer en una sola línea:</p>
+
+        <div class="flex-highlight">
+            <h5>flex-nowrap (por defecto)</h5>
+            <div class="d-flex flex-nowrap flex-demo">
+                <div class="flex-item" style="min-width: 150px;">Item ancho 1</div>
+                <div class="flex-item" style="min-width: 150px;">Item ancho 2</div>
+                <div class="flex-item" style="min-width: 150px;">Item ancho 3</div>
+                <div class="flex-item" style="min-width: 150px;">Item ancho 4</div>
+            </div>
+
+            <h5 class="mt-3">flex-wrap</h5>
+            <div class="d-flex flex-wrap flex-demo">
+                <div class="flex-item" style="min-width: 150px;">Item ancho 1</div>
+                <div class="flex-item" style="min-width: 150px;">Item ancho 2</div>
+                <div class="flex-item" style="min-width: 150px;">Item ancho 3</div>
+                <div class="flex-item" style="min-width: 150px;">Item ancho 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Utilidades comunes -->
+    <section class="content-section">
+        <h2> Utilidades Comunes de Flexbox</h2>
+        <p>Clases útiles que Bootstrap proporciona para Flexbox:</p>
+
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Clase</th>
+                        <th>Propósito</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>.d-flex</code></td>
+                        <td>Crea un contenedor flex</td>
+                        <td><code>&lt;div class="d-flex"&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>.flex-fill</code></td>
+                        <td>Item ocupa todo el espacio disponible</td>
+                        <td><code>&lt;div class="flex-fill"&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>.flex-grow-1</code></td>
+                        <td>Permite que el item crezca</td>
+                        <td><code>&lt;div class="flex-grow-1"&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>.flex-shrink-0</code></td>
+                        <td>Evita que el item se encoja</td>
+                        <td><code>&lt;div class="flex-shrink-0"&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>.me-auto</code></td>
+                        <td>Margen derecho automático (empuja a la derecha)</td>
+                        <td><code>&lt;div class="me-auto"&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>.ms-auto</code></td>
+                        <td>Margen izquierdo automático (empuja a la izquierda)</td>
+                        <td><code>&lt;div class="ms-auto"&gt;</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Ejercicio práctico -->
+    <section class="content-section">
+        <h2> Ejercicio Práctico</h2>
+        <p>Crea un header de navegación usando Flexbox:</p>
+        
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"> Desafío: Header con Flexbox</h5>
+            </div>
+            <div class="card-body">
+                <p>Crea un header que contenga:</p>
+                <ul>
+                    <li>Logo a la izquierda</li>
+                    <li>Menú de navegación centrado</li>
+                    <li>Botones a la derecha</li>
+                </ul>
+                
+                <div class="code-block">
+                    <span class="text-success">&lt;!-- Header con Flexbox --&gt;</span><br>
+                    &lt;header class="d-flex justify-content-between align-items-center p-3 bg-light"&gt;<br>
+                    &nbsp;&nbsp;<span class="text-success">&lt;!-- Logo --&gt;</span><br>
+                    &nbsp;&nbsp;&lt;div class="logo"&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;h4 class="mb-0"&gt;MiLogo&lt;/h4&gt;<br>
+                    &nbsp;&nbsp;&lt;/div&gt;<br><br>
+                    
+                    &nbsp;&nbsp;<span class="text-success">&lt;!-- Menú centrado --&gt;</span><br>
+                    &nbsp;&nbsp;&lt;nav class="d-flex gap-3"&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;a href="#"&gt;Inicio&lt;/a&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;a href="#"&gt;Servicios&lt;/a&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;a href="#"&gt;Contacto&lt;/a&gt;<br>
+                    &nbsp;&nbsp;&lt;/nav&gt;<br><br>
+                    
+                    &nbsp;&nbsp;<span class="text-success">&lt;!-- Botones a la derecha --&gt;</span><br>
+                    &nbsp;&nbsp;&lt;div class="d-flex gap-2"&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="btn btn-outline-primary"&gt;Login&lt;/button&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;button class="btn btn-primary"&gt;Registro&lt;/button&gt;<br>
+                    &nbsp;&nbsp;&lt;/div&gt;<br>
+                    &lt;/header&gt;
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+</script>
+
+</body>
+</html>

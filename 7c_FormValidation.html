@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .validation-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .validation-example {
+            margin: 0.5rem;
+            padding: 0.5rem 1rem;
+        }
+        .demo-section {
+            padding: 2rem;
+            margin: 1rem 0;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.375rem;
+        }
+        .custom-validation {
+            border-left: 4px solid #0d6efd;
+            padding-left: 1rem;
+        }
+        .validation-preview {
+            background: #e9ecef;
+            padding: 1rem;
+            border-radius: 0.375rem;
+            margin-top: 1rem;
+        }
+        .was-validated .custom-valid-feedback {
+            display: none;
+        }
+        .was-validated .form-control:valid ~ .custom-valid-feedback {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Validación de Formularios</h1>
+        <p>Validación en tiempo real con feedback visual</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Validación básica -->
+    <section class="content-section">
+        <h2> Validación Básica</h2>
+        <p>Validación HTML5 nativa con estilos de Bootstrap.</p>
+
+        <div class="validation-demo">
+            <div class="demo-section">
+                <form class="row g-3 needs-validation" novalidate id="basicValidationForm">
+                    <div class="col-md-6">
+                        <label for="validationCustom01" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="validationCustom01" value="Carla" required>
+                        <div class="valid-feedback">
+                            ¡Se ve bien!
+                        </div>
+                        <div class="invalid-feedback">
+                            Por favor ingresa tu nombre.
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="validationCustom02" class="form-label">Apellido</label>
+                        <input type="text" class="form-control" id="validationCustom02" value="Mamani" required>
+                        <div class="valid-feedback">
+                            ¡Se ve bien!
+                        </div>
+                        <div class="invalid-feedback">
+                            Por favor ingresa tu apellido.
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <label for="validationCustomUsername" class="form-label">Nombre de usuario</label>
+                        <div class="input-group has-validation">
+                            <span class="input-group-text">@</span>
+                            <input type="text" class="form-control" id="validationCustomUsername" 
+                                   aria-describedby="inputGroupPrepend" required>
+                            <div class="invalid-feedback">
+                                Por favor elige un nombre de usuario.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="validationCustomAge" class="form-label">Edad</label>
+                        <input type="number" class="form-control" id="validationCustomAge" min="18" max="100" required>
+                        <div class="invalid-feedback">
+                            Debes tener entre 18 y 100 años.
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+                            <label class="form-check-label" for="invalidCheck">
+                                Acepto los términos y condiciones
+                            </label>
+                            <div class="invalid-feedback">
+                                Debes aceptar los términos y condiciones.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button class="btn btn-primary" type="submit">Enviar formulario</button>
+                        <button class="btn btn-outline-secondary" type="button" onclick="resetValidation()">
+                            Reiniciar validación
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;form class="needs-validation" novalidate&gt;<br>
+            &nbsp;&nbsp;&lt;div class="mb-3"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;label for="validationInput" class="form-label"&gt;Campo requerido&lt;/label&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" class="form-control" id="validationInput" required&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="valid-feedback"&gt;¡Correcto!&lt;/div&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="invalid-feedback"&gt;Este campo es obligatorio.&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;button class="btn btn-primary" type="submit"&gt;Enviar&lt;/button&gt;<br>
+            &lt;/form&gt;<br><br>
+            
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Ejemplo de validación básica<br>
+            &nbsp;&nbsp;const form = document.querySelector('.needs-validation');<br>
+            &nbsp;&nbsp;form.addEventListener('submit', event => {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;if (!form.checkValidity()) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event.preventDefault();<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event.stopPropagation();<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;form.classList.add('was-validated');<br>
+            &nbsp;&nbsp;});<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+    <!-- Validación en tiempo real -->
+    <section class="content-section">
+        <h2>Validación en Tiempo Real</h2>
+        <p>Validación que se ejecuta mientras el usuario escribe.</p>
+
+        <div class="validation-demo">
+            <div class="demo-section">
+                <form id="realtimeValidationForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="realtimeEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="realtimeEmail" 
+                                   placeholder="usuario@ejemplo.com"
+                                   pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                            <div class="valid-feedback">
+                                ✅ Email válido
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Por favor ingresa un email válido
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="realtimePassword" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="realtimePassword" 
+                                   placeholder="Mínimo 8 caracteres"
+                                   pattern=".{8,}"
+                                   oninput="validatePasswordStrength(this.value)">
+                            <div class="valid-feedback">
+                                ✅ Contraseña segura
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ La contraseña debe tener al menos 8 caracteres
+                            </div>
+                            <div class="mt-2">
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" id="passwordStrength" 
+                                         style="width: 0%; transition: width 0.3s;"></div>
+                                </div>
+                                <small class="text-muted" id="passwordFeedback">Seguridad de la contraseña</small>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="realtimeUsername" class="form-label">Nombre de usuario</label>
+                            <input type="text" class="form-control" id="realtimeUsername" 
+                                   placeholder="Entre 3-20 caracteres"
+                                   pattern="[A-Za-z0-9_]{3,20}">
+                            <div class="valid-feedback">
+                                ✅ Usuario disponible
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Usuario debe tener 3-20 caracteres (solo letras, números y _)
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="realtimeBio" class="form-label">Biografía</label>
+                            <textarea class="form-control" id="realtimeBio" rows="3"
+                                      placeholder="Cuéntanos sobre ti..."
+                                      maxlength="200"></textarea>
+                            <div class="d-flex justify-content-between align-items-center mt-1">
+                                <small class="text-muted">
+                                    <span id="charCount">0</span>/200 caracteres
+                                </small>
+                                <small class="text-muted" id="bioFeedback"></small>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="validation-preview mt-3">
+                    <h6>Estado de validación en tiempo real:</h6>
+                    <div id="validationStatus">
+                        <span class="badge bg-secondary">Esperando entrada...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Validación en tiempo real --&gt;<br>
+            &lt;input type="email" class="form-control" id="email" <br>
+            &nbsp;&nbsp;pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"&gt;<br>
+            &lt;div class="valid-feedback"&gt;✅ Válido&lt;/div&gt;<br>
+            &lt;div class="invalid-feedback"&gt;❌ Inválido&lt;/div&gt;<br><br>
+            
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Validación en tiempo real<br>
+            &nbsp;&nbsp;document.getElementById('email').addEventListener('input', function() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;this.classList.remove('is-valid', 'is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;if (this.checkValidity()) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.classList.add('is-valid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;} else if (this.value.length > 0) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.classList.add('is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;});<br><br>
+            
+            &nbsp;&nbsp;// Contador de caracteres<br>
+            &nbsp;&nbsp;document.getElementById('bio').addEventListener('input', function() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;document.getElementById('charCount').textContent = this.value.length;<br>
+            &nbsp;&nbsp;});<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+    <!-- Validación personalizada -->
+    <section class="content-section">
+        <h2> Validación Personalizada</h2>
+        <p>Validadores personalizados y mensajes de error específicos.</p>
+
+        <div class="validation-demo">
+            <div class="demo-section">
+                <form class="custom-validation" id="customValidationForm">
+                    <!-- Validación de URL personalizada -->
+                    <div class="mb-3">
+                        <label for="customUrl" class="form-label">URL personalizada</label>
+                        <input type="text" class="form-control" id="customUrl" 
+                               placeholder="https://ejemplo.com"
+                               oninput="validateCustomUrl(this)">
+                        <div class="valid-feedback">
+                            ✅ URL válida
+                        </div>
+                        <div class="invalid-feedback">
+                            ❌ La URL debe comenzar con http:// o https://
+                        </div>
+                    </div>
+
+                    <!-- Validación de número de teléfono -->
+                    <div class="mb-3">
+                        <label for="customPhone" class="form-label">Teléfono</label>
+                        <input type="tel" class="form-control" id="customPhone" 
+                               placeholder="+51 123 456 789"
+                               oninput="validatePhone(this)">
+                        <div class="valid-feedback">
+                            ✅ Formato de teléfono válido
+                        </div>
+                        <div class="invalid-feedback">
+                            ❌ Formato: +51 123 456 789 o 012345678
+                        </div>
+                    </div>
+
+                    <!-- Validación de fecha futura -->
+                    <div class="mb-3">
+                        <label for="customDate" class="form-label">Fecha futura</label>
+                        <input type="date" class="form-control" id="customDate"
+                               onchange="validateFutureDate(this)">
+                        <div class="valid-feedback">
+                            ✅ Fecha futura válida
+                        </div>
+                        <div class="invalid-feedback">
+                            ❌ La fecha debe ser posterior a hoy
+                        </div>
+                    </div>
+
+                    <!-- Validación de coincidencia de contraseñas -->
+                    <div class="mb-3">
+                        <label for="customPassword" class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" id="customPassword" 
+                               placeholder="Crea una contraseña">
+                    </div>
+                    <div class="mb-3">
+                        <label for="customConfirmPassword" class="form-label">Confirmar contraseña</label>
+                        <input type="password" class="form-control" id="customConfirmPassword" 
+                               placeholder="Repite tu contraseña"
+                               oninput="validatePasswordMatch()">
+                        <div class="valid-feedback">
+                            ✅ Las contraseñas coinciden
+                        </div>
+                        <div class="invalid-feedback">
+                            ❌ Las contraseñas no coinciden
+                        </div>
+                    </div>
+
+                    <!-- Validación de archivo -->
+                    <div class="mb-3">
+                        <label for="customFile" class="form-label">Subir archivo (solo imágenes)</label>
+                        <input class="form-control" type="file" id="customFile" 
+                               accept=".jpg,.jpeg,.png,.gif"
+                               onchange="validateFile(this)">
+                        <div class="valid-feedback">
+                            ✅ Archivo válido
+                        </div>
+                        <div class="invalid-feedback">
+                            ❌ Solo se permiten archivos JPG, PNG o GIF (máx. 2MB)
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" onclick="validateCustomForm()">
+                        Validar formulario personalizado
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Validación personalizada de URL<br>
+            &nbsp;&nbsp;function validateCustomUrl(input) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const urlPattern = /^https?:\/\/.+\..+/;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;input.classList.remove('is-valid', 'is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;if (urlPattern.test(input.value)) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input.classList.add('is-valid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;} else if (input.value.length > 0) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input.classList.add('is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;}<br><br>
+            
+            &nbsp;&nbsp;// Validación de coincidencia de contraseñas<br>
+            &nbsp;&nbsp;function validatePasswordMatch() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const password = document.getElementById('customPassword');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const confirm = document.getElementById('customConfirmPassword');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;confirm.classList.remove('is-valid', 'is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;if (confirm.value === password.value && confirm.value.length > 0) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;confirm.classList.add('is-valid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;} else if (confirm.value.length > 0) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;confirm.classList.add('is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+    <!-- Validación con JavaScript avanzado -->
+    <section class="content-section">
+        <h2> Validación Avanzada con JavaScript</h2>
+        <p>Validación compleja con lógica personalizada y APIs.</p>
+
+        <div class="validation-demo">
+            <div class="demo-section">
+                <form id="advancedValidationForm">
+                    <div class="row g-3">
+                        <!-- Validación de CUP -->
+                        <div class="col-md-6">
+                            <label for="advancedCUP" class="form-label">Código Único</label>
+                            <input type="text" class="form-control" id="advancedCUP" 
+                                   placeholder="CUP-123456"
+                                   pattern="CUP-\d{6}"
+                                   oninput="validateCUP(this.value)">
+                            <div class="valid-feedback">
+                                ✅ CUP válido
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Formato: CUP-123456
+                            </div>
+                            <div class="mt-1">
+                                <small class="text-muted" id="cupStatus"></small>
+                            </div>
+                        </div>
+
+                        <!-- Validación de email con verificación -->
+                        <div class="col-md-6">
+                            <label for="advancedEmail" class="form-label">Email con verificación</label>
+                            <div class="input-group">
+                                <input type="email" class="form-control" id="advancedEmail" 
+                                       placeholder="verificar@email.com">
+                                <button class="btn btn-outline-secondary" type="button" 
+                                        onclick="verifyEmailAvailability()">
+                                    Verificar
+                                </button>
+                            </div>
+                            <div class="valid-feedback">
+                                ✅ Email disponible
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Email no disponible o inválido
+                            </div>
+                            <div class="mt-1">
+                                <small class="text-muted" id="emailStatus"></small>
+                            </div>
+                        </div>
+
+                        <!-- Validación de tarjeta de crédito -->
+                        <div class="col-12">
+                            <label for="advancedCard" class="form-label">Número de tarjeta</label>
+                            <input type="text" class="form-control" id="advancedCard" 
+                                   placeholder="1234 5678 9012 3456"
+                                   oninput="validateCreditCard(this.value)">
+                            <div class="valid-feedback">
+                                ✅ Tarjeta válida
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Número de tarjeta inválido
+                            </div>
+                            <div class="mt-2">
+                                <div id="cardType" class="badge bg-secondary">Tipo: Desconocido</div>
+                            </div>
+                        </div>
+
+                        <!-- Validación de formulario completo -->
+                        <div class="col-12">
+                            <div class="d-flex gap-2 align-items-center">
+                                <button type="button" class="btn btn-success" 
+                                        onclick="validateAdvancedForm()">
+                                    Validar Formulario Completo
+                                </button>
+                                <div id="advancedFormStatus" class="ms-2"></div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Resultados de validación avanzada -->
+                <div class="validation-preview mt-3" id="advancedResults" style="display: none;">
+                    <h6>Resultados de validación avanzada:</h6>
+                    <div id="advancedResultsContent"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Validación de tarjeta de crédito con Luhn<br>
+            &nbsp;&nbsp;function validateCreditCard(number) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const cleanNumber = number.replace(/\s/g, '');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const cardTypes = {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'visa': /^4[0-9]{12}(?:[0-9]{3})?$/,<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'mastercard': /^5[1-5][0-9]{14}$/,<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'amex': /^3[47][0-9]{13}$/<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;};<br><br>
+            
+            &nbsp;&nbsp;&nbsp;&nbsp;// Algoritmo de Luhn<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;let sum = 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;let isEven = false;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;for (let i = cleanNumber.length - 1; i >= 0; i--) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;let digit = parseInt(cleanNumber.charAt(i));<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (isEven) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;digit *= 2;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (digit > 9) digit -= 9;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sum += digit;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;isEven = !isEven;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br><br>
+            
+            &nbsp;&nbsp;&nbsp;&nbsp;const isValid = (sum % 10) === 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;// Actualizar UI...<br>
+            &nbsp;&nbsp;}<br><br>
+            
+            &nbsp;&nbsp;// Verificación asíncrona de email<br>
+            &nbsp;&nbsp;async function verifyEmailAvailability() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const email = document.getElementById('advancedEmail').value;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;// Simulación de verificación con API<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const isAvailable = await checkEmailAPI(email);<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;// Actualizar UI según resultado<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+    <!-- Validación de servidor simulada -->
+    <section class="content-section">
+        <h2> Validación de Servidor Simulada</h2>
+        <p>Simulación de validación del lado del servidor con feedback.</p>
+
+        <div class="validation-demo">
+            <div class="demo-section">
+                <form id="serverValidationForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="serverUsername" class="form-label">Usuario</label>
+                            <input type="text" class="form-control" id="serverUsername" 
+                                   placeholder="Elige un nombre de usuario">
+                            <div class="valid-feedback">
+                                ✅ Usuario disponible
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Usuario no disponible
+                            </div>
+                            <div class="mt-1">
+                                <button type="button" class="btn btn-sm btn-outline-info" 
+                                        onclick="simulateServerValidation('username')">
+                                    Verificar disponibilidad
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="serverEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="serverEmail" 
+                                   placeholder="tu@email.com">
+                            <div class="valid-feedback">
+                                ✅ Email disponible
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Email ya registrado
+                            </div>
+                            <div class="mt-1">
+                                <button type="button" class="btn btn-sm btn-outline-info" 
+                                        onclick="simulateServerValidation('email')">
+                                    Verificar email
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="serverProductCode" class="form-label">Código de producto</label>
+                            <input type="text" class="form-control" id="serverProductCode" 
+                                   placeholder="PROD-ABC-123">
+                            <div class="valid-feedback">
+                                ✅ Código válido
+                            </div>
+                            <div class="invalid-feedback">
+                                ❌ Código no encontrado
+                            </div>
+                            <div class="mt-1">
+                                <button type="button" class="btn btn-sm btn-outline-info" 
+                                        onclick="simulateServerValidation('product')">
+                                    Validar código
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="button" class="btn btn-primary" 
+                                    onclick="simulateFormSubmission()">
+                                Enviar al servidor
+                            </button>
+                            <div class="spinner-border spinner-border-sm text-primary ms-2" 
+                                 id="serverSpinner" style="display: none;"></div>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Respuesta del servidor -->
+                <div class="alert alert-info mt-3" id="serverResponse" style="display: none;">
+                    <h6>Respuesta del servidor:</h6>
+                    <div id="serverResponseContent"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;script&gt;<br>
+            &nbsp;&nbsp;// Simulación de validación de servidor<br>
+            &nbsp;&nbsp;function simulateServerValidation(type) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const input = document.getElementById('server' + type.charAt(0).toUpperCase() + type.slice(1));<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const value = input.value;<br><br>
+            
+            &nbsp;&nbsp;&nbsp;&nbsp;// Simular delay de red<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;setTimeout(() => {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const takenValues = {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'username': ['admin', 'user', 'test'],<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'email': ['existente@email.com', 'admin@site.com'],<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'product': ['PROD-ABC-123', 'PROD-XYZ-789']<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;};<br><br>
+            
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const isAvailable = !takenValues[type].includes(value);<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input.classList.remove('is-valid', 'is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (isAvailable && value.length > 0) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input.classList.add('is-valid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;} else if (value.length > 0) {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input.classList.add('is-invalid');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}, 1000);<br>
+            &nbsp;&nbsp;}<br><br>
+            
+            &nbsp;&nbsp;// Simulación de envío de formulario<br>
+            &nbsp;&nbsp;function simulateFormSubmission() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;const spinner = document.getElementById('serverSpinner');<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;spinner.style.display = 'inline-block';<br><br>
+            
+            &nbsp;&nbsp;&nbsp;&nbsp;setTimeout(() => {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;spinner.style.display = 'none';<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Mostrar respuesta simulada<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}, 2000);<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/script&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Validación básica
+  document.addEventListener('DOMContentLoaded', function() {
+      // Formulario básico
+      const basicForm = document.getElementById('basicValidationForm');
+      if (basicForm) {
+          basicForm.addEventListener('submit', function(event) {
+              if (!this.checkValidity()) {
+                  event.preventDefault();
+                  event.stopPropagation();
+              }
+              this.classList.add('was-validated');
+          });
+      }
+
+      // Validación en tiempo real
+      setupRealtimeValidation();
+      
+      // Configurar validadores personalizados
+      setupCustomValidators();
+  });
+
+  // Configuración de validación en tiempo real
+  function setupRealtimeValidation() {
+      const realtimeFields = ['realtimeEmail', 'realtimePassword', 'realtimeUsername', 'realtimeBio'];
+      
+      realtimeFields.forEach(fieldId => {
+          const field = document.getElementById(fieldId);
+          if (field) {
+              field.addEventListener('input', function() {
+                  this.classList.remove('is-valid', 'is-invalid');
+                  
+                  if (this.checkValidity()) {
+                      this.classList.add('is-valid');
+                  } else if (this.value.length > 0) {
+                      this.classList.add('is-invalid');
+                  }
+                  
+                  updateValidationStatus();
+              });
+          }
+      });
+
+      // Contador de caracteres para biografía
+      const bioField = document.getElementById('realtimeBio');
+      if (bioField) {
+          bioField.addEventListener('input', function() {
+              const count = this.value.length;
+              document.getElementById('charCount').textContent = count;
+              
+              let feedback = '';
+              if (count === 0) {
+                  feedback = 'Escribe algo sobre ti';
+              } else if (count < 50) {
+                  feedback = 'Podrías contar más';
+              } else if (count < 150) {
+                  feedback = '¡Bien!';
+              } else {
+                  feedback = '¡Excelente descripción!';
+              }
+              document.getElementById('bioFeedback').textContent = feedback;
+          });
+      }
+  }
+
+  // Actualizar estado de validación
+  function updateValidationStatus() {
+      const statusElement = document.getElementById('validationStatus');
+      const fields = document.querySelectorAll('#realtimeValidationForm .form-control');
+      
+      let validCount = 0;
+      let totalCount = 0;
+      
+      fields.forEach(field => {
+          if (field.value.length > 0) {
+              totalCount++;
+              if (field.classList.contains('is-valid')) {
+                  validCount++;
+              }
+          }
+      });
+      
+      if (totalCount === 0) {
+          statusElement.innerHTML = '<span class="badge bg-secondary">Esperando entrada...</span>';
+      } else if (validCount === totalCount) {
+          statusElement.innerHTML = '<span class="badge bg-success">✅ Todos los campos son válidos</span>';
+      } else {
+          statusElement.innerHTML = `<span class="badge bg-warning">${validCount}/${totalCount} campos válidos</span>`;
+      }
+  }
+
+  // Configurar validadores personalizados
+  function setupCustomValidators() {
+      // Validación de fortaleza de contraseña
+      window.validatePasswordStrength = function(password) {
+          const strengthBar = document.getElementById('passwordStrength');
+          const feedback = document.getElementById('passwordFeedback');
+          
+          let strength = 0;
+          let message = '';
+          let color = '';
+          
+          if (password.length >= 8) strength += 25;
+          if (/[A-Z]/.test(password)) strength += 25;
+          if (/[0-9]/.test(password)) strength += 25;
+          if (/[^A-Za-z0-9]/.test(password)) strength += 25;
+          
+          if (strength < 25) {
+              message = 'Muy débil';
+              color = 'danger';
+          } else if (strength < 50) {
+              message = 'Débil';
+              color = 'warning';
+          } else if (strength < 75) {
+              message = 'Buena';
+              color = 'info';
+          } else {
+              message = 'Fuerte';
+              color = 'success';
+          }
+          
+          strengthBar.style.width = strength + '%';
+          strengthBar.className = `progress-bar bg-${color}`;
+          feedback.textContent = `Seguridad: ${message}`;
+      };
+
+      // Validación personalizada de URL
+      window.validateCustomUrl = function(input) {
+          const urlPattern = /^https?:\/\/.+\..+/;
+          input.classList.remove('is-valid', 'is-invalid');
+          if (urlPattern.test(input.value)) {
+              input.classList.add('is-valid');
+          } else if (input.value.length > 0) {
+              input.classList.add('is-invalid');
+          }
+      };
+
+      // Validación de teléfono
+      window.validatePhone = function(input) {
+          const phonePattern = /^(\+51\s?)?(\d{3}\s?){2}\d{3}$|^\d{9}$/;
+          input.classList.remove('is-valid', 'is-invalid');
+          if (phonePattern.test(input.value.replace(/\s/g, ''))) {
+              input.classList.add('is-valid');
+          } else if (input.value.length > 0) {
+              input.classList.add('is-invalid');
+          }
+      };
+
+      // Validación de fecha futura
+      window.validateFutureDate = function(input) {
+          const selectedDate = new Date(input.value);
+          const today = new Date();
+          today.setHours(0, 0, 0, 0);
+          
+          input.classList.remove('is-valid', 'is-invalid');
+          if (selectedDate > today) {
+              input.classList.add('is-valid');
+          } else if (input.value) {
+              input.classList.add('is-invalid');
+          }
+      };
+
+      // Validación de coincidencia de contraseñas
+      window.validatePasswordMatch = function() {
+          const password = document.getElementById('customPassword');
+          const confirm = document.getElementById('customConfirmPassword');
+          confirm.classList.remove('is-valid', 'is-invalid');
+          if (confirm.value === password.value && confirm.value.length > 0) {
+              confirm.classList.add('is-valid');
+          } else if (confirm.value.length > 0) {
+              confirm.classList.add('is-invalid');
+          }
+      };
+
+      // Validación de archivo
+      window.validateFile = function(input) {
+          const file = input.files[0];
+          const maxSize = 2 * 1024 * 1024; // 2MB
+          const allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
+          
+          input.classList.remove('is-valid', 'is-invalid');
+          
+          if (file) {
+              if (allowedTypes.includes(file.type) && file.size <= maxSize) {
+                  input.classList.add('is-valid');
+              } else {
+                  input.classList.add('is-invalid');
+              }
+          }
+      };
+  }
+
+  // Función para reiniciar validación
+  function resetValidation() {
+      const form = document.getElementById('basicValidationForm');
+      form.classList.remove('was-validated');
+      form.reset();
+  }
+
+  // Función para validar formulario personalizado
+  function validateCustomForm() {
+      const form = document.getElementById('customValidationForm');
+      const inputs = form.querySelectorAll('input');
+      let allValid = true;
+      
+      inputs.forEach(input => {
+          // Disparar validaciones
+          if (input.oninput) input.oninput({ target: input });
+          
+          if (input.value && input.classList.contains('is-invalid')) {
+              allValid = false;
+          }
+      });
+      
+      if (allValid) {
+          alert('✅ ¡Formulario personalizado válido!');
+      } else {
+          alert('❌ Por favor corrige los errores en el formulario.');
+      }
+  }
+
+  // Simulación de validación de servidor
+  window.simulateServerValidation = function(type) {
+      const inputId = 'server' + type.charAt(0).toUpperCase() + type.slice(1);
+      const input = document.getElementById(inputId);
+      const value = input.value;
+      
+      // Simular delay de red
+      setTimeout(() => {
+          const takenValues = {
+              'username': ['admin', 'user', 'test', 'demo'],
+              'email': ['existente@email.com', 'admin@site.com', 'user@example.com'],
+              'product': ['PROD-ABC-123', 'PROD-XYZ-789', 'ITEM-001']
+          };
+          
+          const isAvailable = !takenValues[type].includes(value);
+          input.classList.remove('is-valid', 'is-invalid');
+          if (isAvailable && value.length > 0) {
+              input.classList.add('is-valid');
+          } else if (value.length > 0) {
+              input.classList.add('is-invalid');
+          }
+      }, 1000);
+  };
+
+  // Simulación de envío de formulario
+  window.simulateFormSubmission = function() {
+      const spinner = document.getElementById('serverSpinner');
+      const response = document.getElementById('serverResponse');
+      const responseContent = document.getElementById('serverResponseContent');
+      
+      spinner.style.display = 'inline-block';
+      
+      setTimeout(() => {
+          spinner.style.display = 'none';
+          response.style.display = 'block';
+          responseContent.innerHTML = `
+              <div class="alert alert-success">
+                  <strong>✅ Éxito:</strong> Formulario enviado correctamente al servidor.
+              </div>
+              <div class="mt-2">
+                  <strong>Datos procesados:</strong>
+                  <ul class="mb-0">
+                      <li>Usuario: ${document.getElementById('serverUsername').value}</li>
+                      <li>Email: ${document.getElementById('serverEmail').value}</li>
+                      <li>Código: ${document.getElementById('serverProductCode').value}</li>
+                  </ul>
+              </div>
+          `;
+      }, 2000);
+  };
+</script>
+
+</body>
+</html>

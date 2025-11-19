@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images - Bootstrap</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Mi CSS personalizado -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .image-demo {
+            background: #f8f9fa;
+            border-radius: 0.375rem;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+        .image-example {
+            margin: 0.5rem;
+        }
+        .demo-section {
+            padding: 2rem;
+            margin: 1rem 0;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.375rem;
+        }
+        .image-preview {
+            background: #e9ecef;
+            padding: 1rem;
+            border-radius: 0.375rem;
+            margin-top: 1rem;
+        }
+        .gallery-item {
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        .image-placeholder {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border-radius: 0.375rem;
+        }
+        .lightbox-img {
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+        .lightbox-img:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Imágenes en Bootstrap</h1>
+        <p>Manejo y presentación de imágenes responsivas</p>
+        <a href="Index.html" class="btn btn-gradient mt-3">
+            Volver a Inicio
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<!-- NAVBAR CORREGIDO -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="">
+            Carla Mamani 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFuturo">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarFuturo">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <!-- Estructura y Layout -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Estructura
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="1a_ Containers.html"> Containers</a></li>
+                        <li><a class="dropdown-item" href="1b_Grid.html"> Grid Basic</a></li>
+                        <li><a class="dropdown-item" href="1c_Flex.html"> Flex</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tipografía y Colores -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Tipografía
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="2a_Typography.html"> Typography</a></li>
+                        <li><a class="dropdown-item" href="2b_Colors.html"> Colors</a></li>
+                        <li><a class="dropdown-item" href="2c_Dark.html"> Dark Mode</a></li>
+                    </ul>
+                </li>
+
+                <!-- Contenido y Elementos Visuales -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Contenido
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3a_Tables.html"> Tables</a></li>
+                        <li><a class="dropdown-item" href="3b_Images.html"> Images</a></li>
+                        <li><a class="dropdown-item" href="3c_Jumbotron.html"> Jumbotron</a></li>
+                        <li><a class="dropdown-item" href="3d_Cards.html"> Cards</a></li>
+                        <li><a class="dropdown-item" href="3e_List.html"> List Groups</a></li>
+                    </ul>
+                </li>
+
+                <!-- Botones y Acciones -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Botones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="4a_Buttons.html"> Buttons</a></li>
+                        <li><a class="dropdown-item" href="4b_Groups.html"> Button Groups</a></li>
+                        <li><a class="dropdown-item" href="4c_Badges.html"> Badges</a></li>
+                        <li><a class="dropdown-item" href="4d_Progress.html"> Progress Bars</a></li>
+                        <li><a class="dropdown-item" href="4e_Spinners.html"> Spinners</a></li>
+                        <li><a class="dropdown-item" href="4f_Pagination.html"> Pagination</a></li>
+                    </ul>
+                </li>
+
+                <!-- Navegación -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Navegación
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="5a_Navs.html"> Navs</a></li>
+                        <li><a class="dropdown-item" href="5b_Navbar.html"> Navbar</a></li>
+                        <li><a class="dropdown-item" href="5c_Dropdowns.html"> Dropdowns</a></li>
+                        <li><a class="dropdown-item" href="5d_Collapse.html"> Collapse</a></li>
+                        <li><a class="dropdown-item" href="5e_Offcanvas.html"> Offcanvas</a></li>
+                        <li><a class="dropdown-item" href="5f_Scrollspy.html"> Scrollspy</a></li>
+                        <li><a class="dropdown-item" href="5g_Carousel.html"> Carousel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Interacciones y Mensajes -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Interacciones
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="6a_Alerts.html"> Alerts</a></li>
+                        <li><a class="dropdown-item" href="6b_Modal.html"> Modal</a></li>
+                        <li><a class="dropdown-item" href="6c_Tooltip.html"> Tooltip</a></li>
+                        <li><a class="dropdown-item" href="6d_Popover.html"> Popover</a></li>
+                        <li><a class="dropdown-item" href="6e_Toast.html"> Toast</a></li>
+                    </ul>
+                </li>
+
+                <!-- Formularios y Utilidades -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Formularios
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="7a_Forms.html"> Forms</a></li>
+                        <li><a class="dropdown-item" href="7c_FormValidation.html"> Form Validation</a></li>
+                        <li><a class="dropdown-item" href="7b_Utilities.html"> Utilities</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+    
+    <!-- Imágenes responsivas -->
+    <section class="content-section">
+        <h2> Imágenes Responsivas</h2>
+        <p>Imágenes que se adaptan automáticamente al tamaño de la pantalla.</p>
+
+        <div class="image-demo">
+            <div class="demo-section">
+                <h5>Imagen responsiva básica</h5>
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" class="img-fluid" alt="Imagen responsiva de ejemplo">
+                    <div class="image-placeholder img-fluid" style="height: 200px; display: none;">
+                        img-fluid (Reemplazar con imagen local)
+                    </div>
+                </div>
+
+                <h5>Imágenes responsivas en grid</h5>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Imagen 1">
+                        <div class="image-placeholder img-fluid rounded" style="height: 150px;">
+                            Imagen 1
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Imagen 2">
+                        <div class="image-placeholder img-fluid rounded" style="height: 150px;">
+                            Imagen 2
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Imagen 3">
+                        <div class="image-placeholder img-fluid rounded" style="height: 150px;">
+                            Imagen 3
+                        </div>
+                    </div>
+                </div>
+
+                <h5>Imagen con max-width</h5>
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" class="img-fluid" style="max-width: 500px;" alt="Imagen con ancho máximo">
+                    <div class="image-placeholder img-fluid" style="max-width: 500px; height: 200px;">
+                        max-width: 500px
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Imagen responsiva básica --&gt;<br>
+            &lt;img src="imagen.jpg" class="img-fluid" alt="Descripción"&gt;<br><br>
+            
+            &lt;!-- Imagen en grid --&gt;<br>
+            &lt;div class="row"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-md-4"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="imagen1.jpg" class="img-fluid rounded" alt="Imagen 1"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-md-4"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="imagen2.jpg" class="img-fluid rounded" alt="Imagen 2"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-md-4"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="imagen3.jpg" class="img-fluid rounded" alt="Imagen 3"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Imagen con ancho máximo --&gt;<br>
+            &lt;img src="imagen.jpg" class="img-fluid" style="max-width: 500px;" alt="Descripción"&gt;
+        </div>
+    </section>
+
+    <!-- Thumbnails -->
+    <section class="content-section">
+        <h2> Thumbnails</h2>
+        <p>Imágenes en miniatura con diferentes estilos y bordes.</p>
+
+        <div class="image-demo">
+            <div class="demo-section text-center">
+                <h5>Thumbnails básicos</h5>
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" alt="Thumbnail" class="img-thumbnail image-example">
+                    <div class="image-placeholder img-thumbnail d-inline-block" style="width: 150px; height: 150px;">
+                        .img-thumbnail
+                    </div>
+                </div>
+
+                <h5>Thumbnails con diferentes bordes</h5>
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" alt="Thumbnail redondo" class="img-thumbnail rounded image-example">
+                    <div class="image-placeholder img-thumbnail rounded d-inline-block" style="width: 150px; height: 150px;">
+                        .rounded
+                    </div>
+                    
+                    <img src="img/ejemplo.jpg" alt="Thumbnail circular" class="img-thumbnail rounded-circle image-example">
+                    <div class="image-placeholder img-thumbnail rounded-circle d-inline-block" style="width: 150px; height: 150px;">
+                        .rounded-circle
+                    </div>
+                    
+                    <img src="img/ejemplo.jpg" alt="Thumbnail con sombra" class="img-thumbnail shadow image-example">
+                    <div class="image-placeholder img-thumbnail shadow d-inline-block" style="width: 150px; height: 150px;">
+                        .shadow
+                    </div>
+                </div>
+
+                <h5>Thumbnails con diferentes tamaños</h5>
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" alt="Thumbnail pequeño" class="img-thumbnail me-2" style="width: 80px; height: 80px;">
+                    <div class="image-placeholder img-thumbnail d-inline-block me-2" style="width: 80px; height: 80px;">
+                        Small
+                    </div>
+                    
+                    <img src="img/ejemplo.jpg" alt="Thumbnail mediano" class="img-thumbnail me-2" style="width: 120px; height: 120px;">
+                    <div class="image-placeholder img-thumbnail d-inline-block me-2" style="width: 120px; height: 120px;">
+                        Medium
+                    </div>
+                    
+                    <img src="img/ejemplo.jpg" alt="Thumbnail grande" class="img-thumbnail" style="width: 180px; height: 180px;">
+                    <div class="image-placeholder img-thumbnail d-inline-block" style="width: 180px; height: 180px;">
+                        Large
+                    </div>
+                </div>
+
+                <h5>Thumbnails en grid</h5>
+                <div class="row">
+                    <div class="col-6 col-md-3 mb-3">
+                        <img src="img/ejemplo.jpg" alt="Grid 1" class="img-thumbnail w-100">
+                        <div class="image-placeholder img-thumbnail w-100" style="height: 100px;">
+                            Grid 1
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 mb-3">
+                        <img src="img/ejemplo.jpg" alt="Grid 2" class="img-thumbnail w-100">
+                        <div class="image-placeholder img-thumbnail w-100" style="height: 100px;">
+                            Grid 2
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 mb-3">
+                        <img src="img/ejemplo.jpg" alt="Grid 3" class="img-thumbnail w-100">
+                        <div class="image-placeholder img-thumbnail w-100" style="height: 100px;">
+                            Grid 3
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 mb-3">
+                        <img src="img/ejemplo.jpg" alt="Grid 4" class="img-thumbnail w-100">
+                        <div class="image-placeholder img-thumbnail w-100" style="height: 100px;">
+                            Grid 4
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Thumbnail básico --&gt;<br>
+            &lt;img src="imagen.jpg" class="img-thumbnail" alt="Thumbnail"&gt;<br><br>
+            
+            &lt;!-- Thumbnail con bordes --&gt;<br>
+            &lt;img src="imagen.jpg" class="img-thumbnail rounded" alt="Redondo"&gt;<br>
+            &lt;img src="imagen.jpg" class="img-thumbnail rounded-circle" alt="Circular"&gt;<br>
+            &lt;img src="imagen.jpg" class="img-thumbnail shadow" alt="Con sombra"&gt;<br><br>
+            
+            &lt;!-- Thumbnail con tamaño personalizado --&gt;<br>
+            &lt;img src="imagen.jpg" class="img-thumbnail" style="width: 150px; height: 150px;" alt="Thumbnail"&gt;<br><br>
+            
+            &lt;!-- Thumbnails en grid --&gt;<br>
+            &lt;div class="row"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-6 col-md-3"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="imagen.jpg" class="img-thumbnail w-100" alt="Imagen"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Alineación de imágenes -->
+    <section class="content-section">
+        <h2> Alineación de Imágenes</h2>
+        <p>Diferentes formas de alinear imágenes dentro del contenido.</p>
+
+        <div class="image-demo">
+            <div class="demo-section">
+                <h5>Alineación con float</h5>
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" class="rounded float-start me-3" alt="Izquierda" style="width: 200px;">
+                    <div class="image-placeholder rounded float-start me-3" style="width: 200px; height: 150px;">
+                        .float-start
+                    </div>
+                    <p class="text-muted">Esta imagen está alineada a la izquierda usando la clase .float-start. El texto fluye alrededor de la imagen de manera natural. Puedes usar esta técnica para crear layouts atractivos donde las imágenes complementan el contenido textual.</p>
+                    <div class="clearfix"></div>
+                </div>
+
+                <div class="mb-4">
+                    <img src="img/ejemplo.jpg" class="rounded float-end ms-3" alt="Derecha" style="width: 200px;">
+                    <div class="image-placeholder rounded float-end ms-3" style="width: 200px; height: 150px;">
+                        .float-end
+                    </div>
+                    <p class="text-muted">Esta imagen está alineada a la derecha usando .float-end. Observa cómo el texto se ajusta automáticamente alrededor de la imagen. Es importante usar .clearfix después de elementos flotantes para evitar problemas de layout.</p>
+                    <div class="clearfix"></div>
+                </div>
+
+                <h5>Alineación con flexbox</h5>
+                <div class="d-flex align-items-center mb-4 p-3 bg-light rounded">
+                    <img src="img/ejemplo.jpg" class="rounded me-3" alt="Flex izquierda" style="width: 120px;">
+                    <div class="image-placeholder rounded me-3" style="width: 120px; height: 80px;">
+                        Flex item
+                    </div>
+                    <div>
+                        <h6 class="mb-1">Imagen alineada con flexbox</h6>
+                        <p class="mb-0 text-muted">Usando d-flex y align-items-center para alinear verticalmente la imagen con el texto.</p>
+                    </div>
+                </div>
+
+                <h5>Alineación con text-align</h5>
+                <div class="text-center mb-4">
+                    <img src="img/ejemplo.jpg" class="img-thumbnail" alt="Centrada" style="max-width: 300px;">
+                    <div class="image-placeholder img-thumbnail mx-auto" style="max-width: 300px; height: 150px;">
+                        .text-center
+                    </div>
+                    <p class="text-muted mt-2">Imagen centrada usando .text-center en el contenedor padre.</p>
+                </div>
+
+                <div class="text-end mb-4">
+                    <img src="img/ejemplo.jpg" class="img-thumbnail" alt="Derecha" style="max-width: 300px;">
+                    <div class="image-placeholder img-thumbnail ms-auto" style="max-width: 300px; height: 150px;">
+                        .text-end
+                    </div>
+                    <p class="text-muted mt-2">Imagen alineada a la derecha usando .text-end.</p>
+                </div>
+
+                <h5>Alineación vertical</h5>
+                <div class="row align-items-center bg-light p-3 rounded mb-4">
+                    <div class="col-md-4 text-center">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail align-top" alt="Arriba" style="width: 100px;">
+                        <div class="image-placeholder img-thumbnail align-top d-inline-block" style="width: 100px; height: 80px;">
+                            .align-top
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail align-middle" alt="Medio" style="width: 100px;">
+                        <div class="image-placeholder img-thumbnail align-middle d-inline-block" style="width: 100px; height: 80px;">
+                            .align-middle
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail align-bottom" alt="Abajo" style="width: 100px;">
+                        <div class="image-placeholder img-thumbnail align-bottom d-inline-block" style="width: 100px; height: 80px;">
+                            .align-bottom
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Alineación con float --&gt;<br>
+            &lt;img src="imagen.jpg" class="float-start" alt="Izquierda"&gt;<br>
+            &lt;img src="imagen.jpg" class="float-end" alt="Derecha"&gt;<br>
+            &lt;div class="clearfix"&gt;&lt;/div&gt;<br><br>
+            
+            &lt;!-- Alineación con flexbox --&gt;<br>
+            &lt;div class="d-flex align-items-center"&gt;<br>
+            &nbsp;&nbsp;&lt;img src="imagen.jpg" class="me-3" alt="Imagen"&gt;<br>
+            &nbsp;&nbsp;&lt;div&gt;Contenido textual&lt;/div&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Alineación con text-align --&gt;<br>
+            &lt;div class="text-center"&gt;<br>
+            &nbsp;&nbsp;&lt;img src="imagen.jpg" alt="Centrada"&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Alineación vertical --&gt;<br>
+            &lt;img src="imagen.jpg" class="align-top" alt="Arriba"&gt;<br>
+            &lt;img src="imagen.jpg" class="align-middle" alt="Medio"&gt;<br>
+            &lt;img src="imagen.jpg" class="align-bottom" alt="Abajo"&gt;
+        </div>
+    </section>
+
+    <!-- Galería de imágenes -->
+    <section class="content-section">
+        <h2> Galería de Imágenes</h2>
+        <p>Creación de galerías y grids de imágenes responsivos.</p>
+
+        <div class="image-demo">
+            <div class="demo-section">
+                <h5 class="text-center">Galería básica</h5>
+                <div class="row g-3" id="basicGallery">
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail gallery-item w-100" alt="Gallery 1" style="height: 150px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail gallery-item w-100" style="height: 150px;">
+                            Imagen 1
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail gallery-item w-100" alt="Gallery 2" style="height: 150px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail gallery-item w-100" style="height: 150px;">
+                            Imagen 2
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail gallery-item w-100" alt="Gallery 3" style="height: 150px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail gallery-item w-100" style="height: 150px;">
+                            Imagen 3
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail gallery-item w-100" alt="Gallery 4" style="height: 150px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail gallery-item w-100" style="height: 150px;">
+                            Imagen 4
+                        </div>
+                    </div>
+                </div>
+
+                <h5 class="text-center mt-4">Galería con lightbox</h5>
+                <div class="row g-3" id="lightboxGallery">
+                    <div class="col-6 col-md-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail lightbox-img w-100" alt="Lightbox 1" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(this.src, this.alt)" style="height: 120px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail lightbox-img w-100" style="height: 120px;" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage('lightbox-1', 'Imagen 1')">
+                            Lightbox 1
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail lightbox-img w-100" alt="Lightbox 2" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(this.src, this.alt)" style="height: 120px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail lightbox-img w-100" style="height: 120px;" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage('lightbox-2', 'Imagen 2')">
+                            Lightbox 2
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail lightbox-img w-100" alt="Lightbox 3" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(this.src, this.alt)" style="height: 120px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail lightbox-img w-100" style="height: 120px;" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage('lightbox-3', 'Imagen 3')">
+                            Lightbox 3
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail lightbox-img w-100" alt="Lightbox 4" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(this.src, this.alt)" style="height: 120px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail lightbox-img w-100" style="height: 120px;" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage('lightbox-4', 'Imagen 4')">
+                            Lightbox 4
+                        </div>
+                    </div>
+                </div>
+
+                <h5 class="text-center mt-4">Galería con captions</h5>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="img/ejemplo.jpg" class="card-img-top" alt="Card 1" style="height: 200px; object-fit: cover;">
+                            <div class="image-placeholder card-img-top" style="height: 200px;">
+                                Card Image
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Imagen con título</h5>
+                                <p class="card-text">Descripción de la imagen en formato card.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <figure class="figure">
+                            <img src="img/ejemplo.jpg" class="figure-img img-fluid rounded" alt="Figure" style="height: 200px; object-fit: cover;">
+                            <div class="image-placeholder figure-img img-fluid rounded" style="height: 200px;">
+                                Figure
+                            </div>
+                            <figcaption class="figure-caption text-center">Una caption descriptiva para la imagen.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="position-relative">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Overlay" style="height: 200px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded" style="height: 200px;">
+                                Overlay
+                            </div>
+                            <div class="position-absolute bottom-0 start-0 end-0 bg-dark bg-opacity-50 text-white p-2 rounded-bottom">
+                                <h6 class="mb-0">Título overlay</h6>
+                                <small>Texto descriptivo</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal para lightbox -->
+        <div class="modal fade" id="imageModal" tabindex="-1">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalImageTitle">Título de la imagen</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img id="modalImage" src="" class="img-fluid" alt="Imagen modal" style="max-height: 70vh;">
+                        <div class="image-placeholder img-fluid mx-auto" id="modalPlaceholder" style="width: 100%; height: 400px; display: none;">
+                            Imagen en modal
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;!-- Galería básica --&gt;<br>
+            &lt;div class="row g-3"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="col-6 col-md-4 col-lg-3"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="imagen.jpg" class="img-thumbnail w-100" alt="Imagen"&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;<br><br>
+            
+            &lt;!-- Galería con lightbox --&gt;<br>
+            &lt;img src="imagen.jpg" class="lightbox-img" data-bs-toggle="modal" data-bs-target="#imageModal"&gt;<br><br>
+            
+            &lt;!-- Imagen con caption --&gt;<br>
+            &lt;figure class="figure"&gt;<br>
+            &nbsp;&nbsp;&lt;img src="imagen.jpg" class="figure-img img-fluid rounded"&gt;<br>
+            &nbsp;&nbsp;&lt;figcaption class="figure-caption"&gt;Descripción&lt;/figcaption&gt;<br>
+            &lt;/figure&gt;<br><br>
+            
+            &lt;!-- Modal para lightbox --&gt;<br>
+            &lt;div class="modal fade" id="imageModal"&gt;<br>
+            &nbsp;&nbsp;&lt;div class="modal-dialog modal-lg"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;div class="modal-content"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;img id="modalImage" src="" class="img-fluid"&gt;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+            &nbsp;&nbsp;&lt;/div&gt;<br>
+            &lt;/div&gt;
+        </div>
+    </section>
+
+    <!-- Imágenes con efectos -->
+    <section class="content-section">
+        <h2> Efectos en Imágenes</h2>
+        <p>Efectos visuales y transformaciones aplicadas a imágenes.</p>
+
+        <div class="image-demo">
+            <div class="demo-section text-center">
+                <h5>Efectos de hover</h5>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-3">
+                        <div class="position-relative overflow-hidden">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded hover-zoom" alt="Zoom" style="height: 150px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded hover-zoom" style="height: 150px;">
+                                .hover-zoom
+                            </div>
+                        </div>
+                        <small class="text-muted">Zoom on hover</small>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="position-relative overflow-hidden">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded hover-grayscale" alt="Grayscale" style="height: 150px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded hover-grayscale" style="height: 150px;">
+                                .hover-grayscale
+                            </div>
+                        </div>
+                        <small class="text-muted">Grayscale on hover</small>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="position-relative overflow-hidden">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded hover-brightness" alt="Brightness" style="height: 150px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded hover-brightness" style="height: 150px;">
+                                .hover-brightness
+                            </div>
+                        </div>
+                        <small class="text-muted">Brightness on hover</small>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="position-relative overflow-hidden">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded hover-blur" alt="Blur" style="height: 150px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded hover-blur" style="height: 150px;">
+                                .hover-blur
+                            </div>
+                        </div>
+                        <small class="text-muted">Blur on hover</small>
+                    </div>
+                </div>
+
+                <h5>Efectos de overlay</h5>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="position-relative overlay-container">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Overlay 1" style="height: 200px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded" style="height: 200px;">
+                                Overlay
+                            </div>
+                            <div class="overlay-content">
+                                <h6 class="text-white">Título Overlay</h6>
+                                <button class="btn btn-sm btn-light">Ver más</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="position-relative overlay-container">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Overlay 2" style="height: 200px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded" style="height: 200px;">
+                                Overlay
+                            </div>
+                            <div class="overlay-content overlay-fade">
+                                <p class="text-white mb-0">Contenido fade-in</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="position-relative overlay-container">
+                            <img src="img/ejemplo.jpg" class="img-fluid rounded" alt="Overlay 3" style="height: 200px; object-fit: cover;">
+                            <div class="image-placeholder img-fluid rounded" style="height: 200px;">
+                                Overlay
+                            </div>
+                            <div class="overlay-content overlay-slide">
+                                <span class="text-white">← Deslizar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h5>Filtros CSS</h5>
+                <div class="row g-3">
+                    <div class="col-6 col-md-2">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail filter-sepia w-100" alt="Sepia" style="height: 100px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail filter-sepia w-100" style="height: 100px;">
+                            Sepia
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail filter-saturate w-100" alt="Saturate" style="height: 100px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail filter-saturate w-100" style="height: 100px;">
+                            Saturate
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail filter-hue-rotate w-100" alt="Hue" style="height: 100px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail filter-hue-rotate w-100" style="height: 100px;">
+                            Hue
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail filter-invert w-100" alt="Invert" style="height: 100px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail filter-invert w-100" style="height: 100px;">
+                            Invert
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail filter-blur w-100" alt="Blur" style="height: 100px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail filter-blur w-100" style="height: 100px;">
+                            Blur
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <img src="img/ejemplo.jpg" class="img-thumbnail filter-contrast w-100" alt="Contrast" style="height: 100px; object-fit: cover;">
+                        <div class="image-placeholder img-thumbnail filter-contrast w-100" style="height: 100px;">
+                            Contrast
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-block mt-3">
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;/* Efectos hover */<br>
+            &nbsp;&nbsp;.hover-zoom {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;transition: transform 0.3s ease;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;.hover-zoom:hover {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;transform: scale(1.1);<br>
+            &nbsp;&nbsp;}<br><br>
+            
+            &nbsp;&nbsp;.hover-grayscale {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;transition: filter 0.3s ease;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;.hover-grayscale:hover {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;filter: grayscale(100%);<br>
+            &nbsp;&nbsp;}<br><br>
+            
+            &nbsp;&nbsp;/* Overlay effects */<br>
+            &nbsp;&nbsp;.overlay-container {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;cursor: pointer;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;.overlay-content {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;position: absolute;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;top: 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;left: 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;right: 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;bottom: 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;background: rgba(0,0,0,0.7);<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;align-items: center;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;justify-content: center;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;opacity: 0;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;transition: opacity 0.3s ease;<br>
+            &nbsp;&nbsp;}<br>
+            &nbsp;&nbsp;.overlay-container:hover .overlay-content {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;opacity: 1;<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/style&gt;
+        </div>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <p class="text-center mb-0">&copy; 2025 Carla Mamani - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+  // Efecto de navbar al hacer scroll
+  window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.navbar-custom');
+      if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+          navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+      } else {
+          navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+          navbar.style.boxShadow = 'var(--shadow)';
+      }
+  });
+
+  // Resaltar código al hacer clic
+  document.querySelectorAll('.code-block').forEach(block => {
+      block.addEventListener('click', function() {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(this);
+          selection.removeAllRanges();
+          selection.addRange(range);
+      });
+  });
+
+  // Funcionalidad para el lightbox
+  function setModalImage(src, alt) {
+      document.getElementById('modalImage').src = src;
+      document.getElementById('modalImageTitle').textContent = alt;
+      
+      // Si es un placeholder, mostrar el placeholder en el modal
+      if (src.includes('placeholder')) {
+          document.getElementById('modalImage').style.display = 'none';
+          document.getElementById('modalPlaceholder').style.display = 'flex';
+          document.getElementById('modalPlaceholder').textContent = alt;
+      } else {
+          document.getElementById('modalImage').style.display = 'block';
+          document.getElementById('modalPlaceholder').style.display = 'none';
+      }
+  }
+
+  // Efectos CSS para imágenes
+  const style = document.createElement('style');
+  style.textContent = `
+      /* Efectos hover */
+      .hover-zoom {
+          transition: transform 0.3s ease;
+      }
+      .hover-zoom:hover {
+          transform: scale(1.1);
+      }
+      
+      .hover-grayscale {
+          transition: filter 0.3s ease;
+      }
+      .hover-grayscale:hover {
+          filter: grayscale(100%);
+      }
+      
+      .hover-brightness {
+          transition: filter 0.3s ease;
+      }
+      .hover-brightness:hover {
+          filter: brightness(1.3);
+      }
+      
+      .hover-blur {
+          transition: filter 0.3s ease;
+      }
+      .hover-blur:hover {
+          filter: blur(2px);
+      }
+      
+      /* Overlay effects */
+      .overlay-container {
+          cursor: pointer;
+      }
+      .overlay-content {
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: rgba(0,0,0,0.7);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          opacity: 0;
+          transition: opacity 0.3s ease;
+          border-radius: 0.375rem;
+      }
+      .overlay-container:hover .overlay-content {
+          opacity: 1;
+      }
+      
+      .overlay-fade {
+          transition: opacity 0.5s ease;
+      }
+      
+      .overlay-slide {
+          transform: translateX(-100%);
+          transition: transform 0.3s ease;
+      }
+      .overlay-container:hover .overlay-slide {
+          transform: translateX(0);
+      }
+      
+      /* Filtros CSS */
+      .filter-sepia {
+          filter: sepia(100%);
+      }
+      .filter-saturate {
+          filter: saturate(200%);
+      }
+      .filter-hue-rotate {
+          filter: hue-rotate(90deg);
+      }
+      .filter-invert {
+          filter: invert(100%);
+      }
+      .filter-blur {
+          filter: blur(1px);
+      }
+      .filter-contrast {
+          filter: contrast(150%);
+      }
+      
+      /* Efectos de galería */
+      .gallery-item {
+          transition: all 0.3s ease;
+      }
+      .gallery-item:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      }
+  `;
+  document.head.appendChild(style);
+
+  // Ocultar imágenes reales y mostrar placeholders (para demostración)
+  document.addEventListener('DOMContentLoaded', function() {
+      // En una implementación real, aquí irían tus imágenes locales
+      // Por ahora, ocultamos las img tags y mostramos los placeholders
+      document.querySelectorAll('img').forEach(img => {
+          if (img.src.includes('placeholder') || img.src.includes('images/')) {
+              img.style.display = 'none';
+          }
+      });
+  });
+</script>
+
+</body>
+</html>
